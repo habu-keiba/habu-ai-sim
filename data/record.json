@@ -6358,8 +6358,42 @@
           "hash": "135db3f5ea2bf9c78f0d2c6948d8df102315d06cf774ce7e3adae23dab639164",
           "evMin": 1.2,
           "pickCount": 2,
-          "revealed": false,
-          "picks": null
+          "revealed": true,
+          "picks": [
+            {
+              "date": "2026.11.29",
+              "place": "京都",
+              "race": "8",
+              "raceName": "２勝ｸﾗｽ",
+              "cls": "2勝",
+              "dist": "芝2200",
+              "postTime": "13:30",
+              "number": 9,
+              "name": "サトノアグード",
+              "winProb": 0.3381,
+              "ev": 1.525,
+              "oddsAtPredict": 5.5,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            },
+            {
+              "date": "2026.11.29",
+              "place": "東京",
+              "race": "12",
+              "raceName": "ＪＣG1",
+              "cls": "G1",
+              "dist": "芝2400",
+              "postTime": "15:40",
+              "number": 4,
+              "name": "クロワデュノール",
+              "winProb": 0.278,
+              "ev": 1.345,
+              "oddsAtPredict": 5.9,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            }
+          ],
+          "revealedAt": "2026-11-29 17:43:58 JST"
         },
         {
           "v": 2,
@@ -6368,8 +6402,42 @@
           "hash": "702b11f1c21fce5e817b37e039139b0a15a161dbcdee0353c5e01daed2f5e2bd",
           "evMin": 1.2,
           "pickCount": 2,
-          "revealed": false,
-          "picks": null
+          "revealed": true,
+          "picks": [
+            {
+              "date": "2026.11.29",
+              "place": "京都",
+              "race": "8",
+              "raceName": "２勝ｸﾗｽ",
+              "cls": "2勝",
+              "dist": "芝2200",
+              "postTime": "13:30",
+              "number": 9,
+              "name": "サトノアグード",
+              "winProb": 0.3381,
+              "ev": 1.497,
+              "oddsAtPredict": 5.4,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            },
+            {
+              "date": "2026.11.29",
+              "place": "東京",
+              "race": "12",
+              "raceName": "ＪＣG1",
+              "cls": "G1",
+              "dist": "芝2400",
+              "postTime": "15:40",
+              "number": 4,
+              "name": "クロワデュノール",
+              "winProb": 0.278,
+              "ev": 1.368,
+              "oddsAtPredict": 6,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            }
+          ],
+          "revealedAt": "2026-11-29 17:43:58 JST"
         },
         {
           "v": 3,
@@ -6378,8 +6446,58 @@
           "hash": "232ec4c6d19d0fafb513b9d9f8be996b6008dc29313167f0e282a5a11969f9c2",
           "evMin": 1.2,
           "pickCount": 3,
-          "revealed": false,
-          "picks": null
+          "revealed": true,
+          "picks": [
+            {
+              "date": "2026.11.29",
+              "place": "京都",
+              "race": "3",
+              "raceName": "新馬",
+              "cls": "新馬",
+              "dist": "芝1200",
+              "postTime": "10:40",
+              "number": 4,
+              "name": "スチールラン",
+              "winProb": 0.1394,
+              "ev": 1.438,
+              "oddsAtPredict": 13.9,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            },
+            {
+              "date": "2026.11.29",
+              "place": "京都",
+              "race": "8",
+              "raceName": "２勝ｸﾗｽ",
+              "cls": "2勝",
+              "dist": "芝2200",
+              "postTime": "13:30",
+              "number": 9,
+              "name": "サトノアグード",
+              "winProb": 0.3381,
+              "ev": 1.497,
+              "oddsAtPredict": 5.4,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            },
+            {
+              "date": "2026.11.29",
+              "place": "東京",
+              "race": "12",
+              "raceName": "ＪＣG1",
+              "cls": "G1",
+              "dist": "芝2400",
+              "postTime": "15:40",
+              "number": 4,
+              "name": "クロワデュノール",
+              "winProb": 0.278,
+              "ev": 1.345,
+              "oddsAtPredict": 5.9,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            }
+          ],
+          "revealedAt": "2026-11-29 17:43:58 JST"
         },
         {
           "v": 4,
@@ -6388,8 +6506,58 @@
           "hash": "0ef4cb2b0b867038a9e4e72ca7b714964a9da0d9efecc5ff27d6f9f79b71171d",
           "evMin": 1.2,
           "pickCount": 3,
-          "revealed": false,
-          "picks": null
+          "revealed": true,
+          "picks": [
+            {
+              "date": "2026.11.29",
+              "place": "京都",
+              "race": "3",
+              "raceName": "新馬",
+              "cls": "新馬",
+              "dist": "芝1200",
+              "postTime": "10:40",
+              "number": 4,
+              "name": "スチールラン",
+              "winProb": 0.1394,
+              "ev": 2.913,
+              "oddsAtPredict": 25.7,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            },
+            {
+              "date": "2026.11.29",
+              "place": "京都",
+              "race": "8",
+              "raceName": "２勝ｸﾗｽ",
+              "cls": "2勝",
+              "dist": "芝2200",
+              "postTime": "13:30",
+              "number": 9,
+              "name": "サトノアグード",
+              "winProb": 0.3381,
+              "ev": 1.497,
+              "oddsAtPredict": 5.4,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            },
+            {
+              "date": "2026.11.29",
+              "place": "東京",
+              "race": "12",
+              "raceName": "ＪＣG1",
+              "cls": "G1",
+              "dist": "芝2400",
+              "postTime": "15:40",
+              "number": 4,
+              "name": "クロワデュノール",
+              "winProb": 0.278,
+              "ev": 1.345,
+              "oddsAtPredict": 5.9,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            }
+          ],
+          "revealedAt": "2026-11-29 17:43:58 JST"
         },
         {
           "v": 5,
@@ -6398,8 +6566,74 @@
           "hash": "3bb032048ae37d5a16866434046800d24c6165afee6ecb5e77017cc59efd8bd5",
           "evMin": 1.2,
           "pickCount": 4,
-          "revealed": false,
-          "picks": null
+          "revealed": true,
+          "picks": [
+            {
+              "date": "2026.11.29",
+              "place": "京都",
+              "race": "3",
+              "raceName": "新馬",
+              "cls": "新馬",
+              "dist": "芝1200",
+              "postTime": "10:40",
+              "number": 4,
+              "name": "スチールラン",
+              "winProb": 0.1394,
+              "ev": 2.476,
+              "oddsAtPredict": 50.9,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            },
+            {
+              "date": "2026.11.29",
+              "place": "京都",
+              "race": "8",
+              "raceName": "２勝ｸﾗｽ",
+              "cls": "2勝",
+              "dist": "芝2200",
+              "postTime": "13:30",
+              "number": 9,
+              "name": "サトノアグード",
+              "winProb": 0.3381,
+              "ev": 1.442,
+              "oddsAtPredict": 5.2,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            },
+            {
+              "date": "2026.11.29",
+              "place": "東京",
+              "race": "4",
+              "raceName": "未勝利*",
+              "cls": "未勝利",
+              "dist": "芝1400",
+              "postTime": "10:55",
+              "number": 9,
+              "name": "$インワンズブラッド",
+              "winProb": 0.22690000000000002,
+              "ev": 1.321,
+              "oddsAtPredict": 7.1,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            },
+            {
+              "date": "2026.11.29",
+              "place": "東京",
+              "race": "12",
+              "raceName": "ＪＣG1",
+              "cls": "G1",
+              "dist": "芝2400",
+              "postTime": "15:40",
+              "number": 4,
+              "name": "クロワデュノール",
+              "winProb": 0.278,
+              "ev": 1.345,
+              "oddsAtPredict": 5.9,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            }
+          ],
+          "revealedAt": "2026-11-29 17:43:58 JST"
         },
         {
           "v": 6,
@@ -6408,8 +6642,74 @@
           "hash": "a9ea8050cf50f9c626683b03c2eb002b943547c9c0e821c17e33e73ee5e69114",
           "evMin": 1.2,
           "pickCount": 4,
-          "revealed": false,
-          "picks": null
+          "revealed": true,
+          "picks": [
+            {
+              "date": "2026.11.29",
+              "place": "京都",
+              "race": "3",
+              "raceName": "新馬",
+              "cls": "新馬",
+              "dist": "芝1200",
+              "postTime": "10:40",
+              "number": 4,
+              "name": "スチールラン",
+              "winProb": 0.1394,
+              "ev": 2.476,
+              "oddsAtPredict": 50.9,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            },
+            {
+              "date": "2026.11.29",
+              "place": "京都",
+              "race": "8",
+              "raceName": "２勝ｸﾗｽ",
+              "cls": "2勝",
+              "dist": "芝2200",
+              "postTime": "13:30",
+              "number": 9,
+              "name": "サトノアグード",
+              "winProb": 0.3381,
+              "ev": 1.442,
+              "oddsAtPredict": 5.2,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            },
+            {
+              "date": "2026.11.29",
+              "place": "東京",
+              "race": "4",
+              "raceName": "未勝利*",
+              "cls": "未勝利",
+              "dist": "芝1400",
+              "postTime": "10:55",
+              "number": 9,
+              "name": "$インワンズブラッド",
+              "winProb": 0.22690000000000002,
+              "ev": 1.321,
+              "oddsAtPredict": 7.1,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            },
+            {
+              "date": "2026.11.29",
+              "place": "東京",
+              "race": "12",
+              "raceName": "ＪＣG1",
+              "cls": "G1",
+              "dist": "芝2400",
+              "postTime": "15:40",
+              "number": 4,
+              "name": "クロワデュノール",
+              "winProb": 0.278,
+              "ev": 1.368,
+              "oddsAtPredict": 6,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            }
+          ],
+          "revealedAt": "2026-11-29 17:43:58 JST"
         },
         {
           "v": 7,
@@ -6418,8 +6718,74 @@
           "hash": "16b8f04282c0a92422c0da8c6a019a4a3fc8542c40903f8b39c07043c052d0d6",
           "evMin": 1.2,
           "pickCount": 4,
-          "revealed": false,
-          "picks": null
+          "revealed": true,
+          "picks": [
+            {
+              "date": "2026.11.29",
+              "place": "京都",
+              "race": "3",
+              "raceName": "新馬",
+              "cls": "新馬",
+              "dist": "芝1200",
+              "postTime": "10:40",
+              "number": 4,
+              "name": "スチールラン",
+              "winProb": 0.1394,
+              "ev": 2.476,
+              "oddsAtPredict": 50.9,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            },
+            {
+              "date": "2026.11.29",
+              "place": "京都",
+              "race": "8",
+              "raceName": "２勝ｸﾗｽ",
+              "cls": "2勝",
+              "dist": "芝2200",
+              "postTime": "13:30",
+              "number": 9,
+              "name": "サトノアグード",
+              "winProb": 0.3381,
+              "ev": 1.414,
+              "oddsAtPredict": 5.1,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            },
+            {
+              "date": "2026.11.29",
+              "place": "東京",
+              "race": "4",
+              "raceName": "未勝利*",
+              "cls": "未勝利",
+              "dist": "芝1400",
+              "postTime": "10:55",
+              "number": 9,
+              "name": "$インワンズブラッド",
+              "winProb": 0.22690000000000002,
+              "ev": 1.321,
+              "oddsAtPredict": 7.1,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            },
+            {
+              "date": "2026.11.29",
+              "place": "東京",
+              "race": "12",
+              "raceName": "ＪＣG1",
+              "cls": "G1",
+              "dist": "芝2400",
+              "postTime": "15:40",
+              "number": 4,
+              "name": "クロワデュノール",
+              "winProb": 0.278,
+              "ev": 1.368,
+              "oddsAtPredict": 6,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            }
+          ],
+          "revealedAt": "2026-11-29 17:43:58 JST"
         },
         {
           "v": 8,
@@ -6428,8 +6794,74 @@
           "hash": "1bb267fab8637dd21379001f5295f161759d14687cbc65c6adac6508eb418e23",
           "evMin": 1.2,
           "pickCount": 4,
-          "revealed": false,
-          "picks": null
+          "revealed": true,
+          "picks": [
+            {
+              "date": "2026.11.29",
+              "place": "京都",
+              "race": "3",
+              "raceName": "新馬",
+              "cls": "新馬",
+              "dist": "芝1200",
+              "postTime": "10:40",
+              "number": 4,
+              "name": "スチールラン",
+              "winProb": 0.1394,
+              "ev": 2.476,
+              "oddsAtPredict": 50.9,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            },
+            {
+              "date": "2026.11.29",
+              "place": "京都",
+              "race": "8",
+              "raceName": "２勝ｸﾗｽ",
+              "cls": "2勝",
+              "dist": "芝2200",
+              "postTime": "13:30",
+              "number": 9,
+              "name": "サトノアグード",
+              "winProb": 0.3468,
+              "ev": 1.422,
+              "oddsAtPredict": 5,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            },
+            {
+              "date": "2026.11.29",
+              "place": "東京",
+              "race": "4",
+              "raceName": "未勝利*",
+              "cls": "未勝利",
+              "dist": "芝1400",
+              "postTime": "10:55",
+              "number": 9,
+              "name": "$インワンズブラッド",
+              "winProb": 0.22690000000000002,
+              "ev": 1.321,
+              "oddsAtPredict": 7.1,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            },
+            {
+              "date": "2026.11.29",
+              "place": "東京",
+              "race": "12",
+              "raceName": "ＪＣG1",
+              "cls": "G1",
+              "dist": "芝2400",
+              "postTime": "15:40",
+              "number": 4,
+              "name": "クロワデュノール",
+              "winProb": 0.278,
+              "ev": 1.368,
+              "oddsAtPredict": 6,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            }
+          ],
+          "revealedAt": "2026-11-29 17:43:58 JST"
         },
         {
           "v": 9,
@@ -6438,8 +6870,74 @@
           "hash": "a0e8dc8eb2f6997abea734885437a412b7701a2ede6e419ba84d2277254b7bc1",
           "evMin": 1.2,
           "pickCount": 4,
-          "revealed": false,
-          "picks": null
+          "revealed": true,
+          "picks": [
+            {
+              "date": "2026.11.29",
+              "place": "京都",
+              "race": "3",
+              "raceName": "新馬",
+              "cls": "新馬",
+              "dist": "芝1200",
+              "postTime": "10:40",
+              "number": 4,
+              "name": "スチールラン",
+              "winProb": 0.1394,
+              "ev": 2.476,
+              "oddsAtPredict": 50.9,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            },
+            {
+              "date": "2026.11.29",
+              "place": "京都",
+              "race": "8",
+              "raceName": "２勝ｸﾗｽ",
+              "cls": "2勝",
+              "dist": "芝2200",
+              "postTime": "13:30",
+              "number": 9,
+              "name": "サトノアグード",
+              "winProb": 0.3468,
+              "ev": 1.352,
+              "oddsAtPredict": 4.8,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            },
+            {
+              "date": "2026.11.29",
+              "place": "東京",
+              "race": "4",
+              "raceName": "未勝利*",
+              "cls": "未勝利",
+              "dist": "芝1400",
+              "postTime": "10:55",
+              "number": 9,
+              "name": "$インワンズブラッド",
+              "winProb": 0.22690000000000002,
+              "ev": 1.321,
+              "oddsAtPredict": 7.1,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            },
+            {
+              "date": "2026.11.29",
+              "place": "東京",
+              "race": "12",
+              "raceName": "ＪＣG1",
+              "cls": "G1",
+              "dist": "芝2400",
+              "postTime": "15:40",
+              "number": 4,
+              "name": "クロワデュノール",
+              "winProb": 0.278,
+              "ev": 1.368,
+              "oddsAtPredict": 6,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            }
+          ],
+          "revealedAt": "2026-11-29 17:43:58 JST"
         },
         {
           "v": 10,
@@ -6448,8 +6946,58 @@
           "hash": "dbec4a55f62770bfeb934972c3bc91f141c21f87341981ae3d0db0253776549c",
           "evMin": 1.2,
           "pickCount": 3,
-          "revealed": false,
-          "picks": null
+          "revealed": true,
+          "picks": [
+            {
+              "date": "2026.11.29",
+              "place": "京都",
+              "race": "3",
+              "raceName": "新馬",
+              "cls": "新馬",
+              "dist": "芝1200",
+              "postTime": "10:40",
+              "number": 4,
+              "name": "スチールラン",
+              "winProb": 0.1394,
+              "ev": 2.476,
+              "oddsAtPredict": 50.9,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            },
+            {
+              "date": "2026.11.29",
+              "place": "東京",
+              "race": "4",
+              "raceName": "未勝利*",
+              "cls": "未勝利",
+              "dist": "芝1400",
+              "postTime": "10:55",
+              "number": 9,
+              "name": "$インワンズブラッド",
+              "winProb": 0.22690000000000002,
+              "ev": 1.321,
+              "oddsAtPredict": 7.1,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            },
+            {
+              "date": "2026.11.29",
+              "place": "東京",
+              "race": "12",
+              "raceName": "ＪＣG1",
+              "cls": "G1",
+              "dist": "芝2400",
+              "postTime": "15:40",
+              "number": 4,
+              "name": "クロワデュノール",
+              "winProb": 0.278,
+              "ev": 1.39,
+              "oddsAtPredict": 6.1,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            }
+          ],
+          "revealedAt": "2026-11-29 17:43:58 JST"
         },
         {
           "v": 11,
@@ -6458,8 +7006,58 @@
           "hash": "320603f751dbfe56e3a679a217effab23c7d6a4c16b1a0895f62759d896d6404",
           "evMin": 1.2,
           "pickCount": 3,
-          "revealed": false,
-          "picks": null
+          "revealed": true,
+          "picks": [
+            {
+              "date": "2026.11.29",
+              "place": "京都",
+              "race": "3",
+              "raceName": "新馬",
+              "cls": "新馬",
+              "dist": "芝1200",
+              "postTime": "10:40",
+              "number": 4,
+              "name": "スチールラン",
+              "winProb": 0.1394,
+              "ev": 2.476,
+              "oddsAtPredict": 50.9,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            },
+            {
+              "date": "2026.11.29",
+              "place": "東京",
+              "race": "4",
+              "raceName": "未勝利*",
+              "cls": "未勝利",
+              "dist": "芝1400",
+              "postTime": "10:55",
+              "number": 9,
+              "name": "$インワンズブラッド",
+              "winProb": 0.22690000000000002,
+              "ev": 1.321,
+              "oddsAtPredict": 7.1,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            },
+            {
+              "date": "2026.11.29",
+              "place": "東京",
+              "race": "12",
+              "raceName": "ＪＣG1",
+              "cls": "G1",
+              "dist": "芝2400",
+              "postTime": "15:40",
+              "number": 4,
+              "name": "クロワデュノール",
+              "winProb": 0.2887,
+              "ev": 1.42,
+              "oddsAtPredict": 6,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            }
+          ],
+          "revealedAt": "2026-11-29 17:43:58 JST"
         },
         {
           "v": 12,
@@ -6468,8 +7066,58 @@
           "hash": "38cc19da5ec9ffe0b0b82319275da799eb153e871e52e1991b07a0a225c106ef",
           "evMin": 1.2,
           "pickCount": 3,
-          "revealed": false,
-          "picks": null
+          "revealed": true,
+          "picks": [
+            {
+              "date": "2026.11.29",
+              "place": "京都",
+              "race": "3",
+              "raceName": "新馬",
+              "cls": "新馬",
+              "dist": "芝1200",
+              "postTime": "10:40",
+              "number": 4,
+              "name": "スチールラン",
+              "winProb": 0.1394,
+              "ev": 2.476,
+              "oddsAtPredict": 50.9,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            },
+            {
+              "date": "2026.11.29",
+              "place": "東京",
+              "race": "4",
+              "raceName": "未勝利*",
+              "cls": "未勝利",
+              "dist": "芝1400",
+              "postTime": "10:55",
+              "number": 9,
+              "name": "$インワンズブラッド",
+              "winProb": 0.22690000000000002,
+              "ev": 1.321,
+              "oddsAtPredict": 7.1,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            },
+            {
+              "date": "2026.11.29",
+              "place": "東京",
+              "race": "12",
+              "raceName": "ＪＣG1",
+              "cls": "G1",
+              "dist": "芝2400",
+              "postTime": "15:40",
+              "number": 4,
+              "name": "クロワデュノール",
+              "winProb": 0.2887,
+              "ev": 1.397,
+              "oddsAtPredict": 5.9,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            }
+          ],
+          "revealedAt": "2026-11-29 17:43:58 JST"
         },
         {
           "v": 13,
@@ -6478,64 +7126,218 @@
           "hash": "a971e7dd65fa90e1485e58b6006d88f2e2e363958756a917add9b2a1dbb0f686",
           "evMin": 1.2,
           "pickCount": 3,
-          "revealed": false,
-          "picks": null
+          "revealed": true,
+          "picks": [
+            {
+              "date": "2026.11.29",
+              "place": "京都",
+              "race": "3",
+              "raceName": "新馬",
+              "cls": "新馬",
+              "dist": "芝1200",
+              "postTime": "10:40",
+              "number": 4,
+              "name": "スチールラン",
+              "winProb": 0.1394,
+              "ev": 2.476,
+              "oddsAtPredict": 50.9,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            },
+            {
+              "date": "2026.11.29",
+              "place": "東京",
+              "race": "4",
+              "raceName": "未勝利*",
+              "cls": "未勝利",
+              "dist": "芝1400",
+              "postTime": "10:55",
+              "number": 9,
+              "name": "$インワンズブラッド",
+              "winProb": 0.22690000000000002,
+              "ev": 1.321,
+              "oddsAtPredict": 7.1,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            },
+            {
+              "date": "2026.11.29",
+              "place": "東京",
+              "race": "12",
+              "raceName": "ＪＣG1",
+              "cls": "G1",
+              "dist": "芝2400",
+              "postTime": "15:40",
+              "number": 4,
+              "name": "クロワデュノール",
+              "winProb": 0.2887,
+              "ev": 1.444,
+              "oddsAtPredict": 6.1,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            }
+          ],
+          "revealedAt": "2026-11-29 17:43:58 JST"
         }
       ],
-      "result": null
+      "result": {
+        "all": {
+          "bets": 1,
+          "hits": 1,
+          "hitRate": 1,
+          "top3": 1,
+          "top3Rate": 1,
+          "stake": 100,
+          "ret": 210,
+          "roi": 2.1
+        },
+        "adv": {
+          "bets": 1,
+          "hits": 1,
+          "hitRate": 1,
+          "top3": 1,
+          "top3Rate": 1,
+          "stake": 100,
+          "ret": 210,
+          "roi": 2.1
+        },
+        "myAll": {
+          "bets": 1,
+          "hits": 1,
+          "hitRate": 1,
+          "top3": 1,
+          "top3Rate": 1,
+          "stake": 100,
+          "ret": 210,
+          "roi": 2.1
+        },
+        "myAdv": {
+          "bets": 1,
+          "hits": 1,
+          "hitRate": 1,
+          "top3": 1,
+          "top3Rate": 1,
+          "stake": 100,
+          "ret": 210,
+          "roi": 2.1
+        },
+        "skipped": 0,
+        "added": 0,
+        "unknown": 0
+      },
+      "official": {
+        "picks": [
+          {
+            "date": "2026.11.29",
+            "place": "京都",
+            "race": "8",
+            "raceName": "２勝ｸﾗｽ",
+            "cls": "2勝",
+            "dist": "芝2200",
+            "postTime": "13:30",
+            "number": 9,
+            "name": "サトノアグード",
+            "winProb": 0.3468,
+            "ev": 1.352,
+            "oddsAtPredict": 4.8,
+            "aiRank": 1,
+            "mark": "★推奨 [AI1位 EV1.2超]",
+            "fromVersion": 9,
+            "finish": 1,
+            "payout": 210
+          },
+          {
+            "date": "2026.11.29",
+            "place": "東京",
+            "race": "12",
+            "raceName": "ＪＣG1",
+            "cls": "G1",
+            "dist": "芝2400",
+            "postTime": "15:40",
+            "number": 4,
+            "name": "クロワデュノール",
+            "winProb": 0.2887,
+            "ev": 1.397,
+            "oddsAtPredict": 5.9,
+            "aiRank": 1,
+            "mark": "★推奨 [AI1位 EV1.2超]",
+            "fromVersion": 12,
+            "excluded": "羽生の判断で見送り（海外馬の評価がないため・レース前）"
+          },
+          {
+            "date": "2026.11.29",
+            "place": "京都",
+            "race": "3",
+            "raceName": "新馬",
+            "cls": "新馬",
+            "dist": "芝1200",
+            "postTime": "10:40",
+            "number": 4,
+            "name": "スチールラン",
+            "winProb": 0.1394,
+            "ev": 2.913,
+            "oddsAtPredict": 25.7,
+            "aiRank": 1,
+            "mark": "★推奨 [AI1位 EV1.2超]",
+            "fromVersion": 4,
+            "excluded": "羽生の判断で見送り（レース前）"
+          }
+        ],
+        "unknownPostTime": 0
+      }
     }
   ],
   "summary": {
     "all": {
-      "days": 19,
-      "bets": 56,
-      "hits": 9,
-      "top3": 22,
-      "stake": 5600,
-      "ret": 4830,
-      "hitRate": 0.16071428571428573,
-      "top3Rate": 0.39285714285714285,
-      "roi": 0.8625
+      "days": 20,
+      "bets": 57,
+      "hits": 10,
+      "top3": 23,
+      "stake": 5700,
+      "ret": 5040,
+      "hitRate": 0.17543859649122806,
+      "top3Rate": 0.40350877192982454,
+      "roi": 0.8842105263157894
     },
     "adv": {
-      "days": 17,
-      "bets": 33,
-      "hits": 7,
-      "top3": 15,
-      "stake": 3300,
-      "ret": 3700,
-      "hitRate": 0.21212121212121213,
-      "top3Rate": 0.45454545454545453,
-      "roi": 1.121212121212121
+      "days": 18,
+      "bets": 34,
+      "hits": 8,
+      "top3": 16,
+      "stake": 3400,
+      "ret": 3910,
+      "hitRate": 0.23529411764705882,
+      "top3Rate": 0.47058823529411764,
+      "roi": 1.15
     },
     "myAll": {
-      "days": 19,
-      "bets": 53,
-      "hits": 9,
-      "top3": 22,
-      "stake": 5300,
-      "ret": 4830,
-      "hitRate": 0.16981132075471697,
-      "top3Rate": 0.41509433962264153,
-      "roi": 0.9113207547169812
+      "days": 20,
+      "bets": 54,
+      "hits": 10,
+      "top3": 23,
+      "stake": 5400,
+      "ret": 5040,
+      "hitRate": 0.18518518518518517,
+      "top3Rate": 0.42592592592592593,
+      "roi": 0.9333333333333333
     },
     "myAdv": {
-      "days": 17,
-      "bets": 33,
-      "hits": 7,
-      "top3": 15,
-      "stake": 3300,
-      "ret": 3700,
-      "hitRate": 0.21212121212121213,
-      "top3Rate": 0.45454545454545453,
-      "roi": 1.121212121212121
+      "days": 18,
+      "bets": 34,
+      "hits": 8,
+      "top3": 16,
+      "stake": 3400,
+      "ret": 3910,
+      "hitRate": 0.23529411764705882,
+      "top3Rate": 0.47058823529411764,
+      "roi": 1.15
     },
     "skipped": 4,
     "added": 1,
     "evMin": 1.2,
     "aiRank": 1,
     "stakePerBet": 100,
-    "updatedAt": "2026-11-28 17:44:20 JST"
+    "updatedAt": "2026-11-29 17:43:59 JST"
   },
   "worldlog": [
     {
@@ -6777,6 +7579,82 @@
       "postRace": false,
       "datHash": "473f82006549fbed26b2396d3520691e724b5bbee4a8ce915cfc34830f441c57",
       "datFile": "data/worlds/2026-11-28_473f8200.dat"
+    },
+    {
+      "date": "2026-11-29",
+      "place": "京都",
+      "race": 12,
+      "raceName": "京阪杯",
+      "grade": "G3",
+      "dist": 1200,
+      "top3": [
+        {
+          "number": 5,
+          "name": "レイピア",
+          "waku": 3
+        },
+        {
+          "number": 3,
+          "name": "ヤブサメ",
+          "waku": 2
+        },
+        {
+          "number": 7,
+          "name": "リリージョワ",
+          "waku": 4
+        }
+      ],
+      "worlds": [],
+      "worldCount": 1000,
+      "payout3t": 21020,
+      "createdAt": "2026-11-27T06:19:43.178Z",
+      "postRace": false,
+      "datHash": "473f82006549fbed26b2396d3520691e724b5bbee4a8ce915cfc34830f441c57",
+      "datFile": "data/worlds/2026-11-29_473f8200.dat"
+    },
+    {
+      "date": "2026-11-29",
+      "place": "東京",
+      "race": 12,
+      "raceName": "ＪＣ",
+      "grade": "G1",
+      "dist": 2400,
+      "top3": [
+        {
+          "number": 8,
+          "name": "オンブズマン",
+          "waku": 4
+        },
+        {
+          "number": 9,
+          "name": "カランダガン",
+          "waku": 5
+        },
+        {
+          "number": 16,
+          "name": "ダノンデサイル",
+          "waku": 8
+        }
+      ],
+      "worlds": [
+        8,
+        66,
+        129,
+        179,
+        248,
+        295,
+        458,
+        594,
+        685,
+        690,
+        806
+      ],
+      "worldCount": 1000,
+      "payout3t": 3710,
+      "createdAt": "2026-11-27T06:19:43.178Z",
+      "postRace": false,
+      "datHash": "473f82006549fbed26b2396d3520691e724b5bbee4a8ce915cfc34830f441c57",
+      "datFile": "data/worlds/2026-11-29_473f8200.dat"
     }
   ],
   "excluded": [
