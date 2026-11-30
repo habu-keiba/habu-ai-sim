@@ -7296,8 +7296,42 @@
           "hash": "29099113b7dccc20ddd2687499e8b90ec79ea7e5031d8b68af8fe3e0d629795e",
           "evMin": 1.2,
           "pickCount": 2,
-          "revealed": false,
-          "picks": null
+          "revealed": true,
+          "picks": [
+            {
+              "date": "2026.11.30",
+              "place": "東京",
+              "race": "5",
+              "raceName": "新馬",
+              "cls": "新馬",
+              "dist": "芝1800",
+              "postTime": "12:15",
+              "number": 2,
+              "name": "ブルーマーブル",
+              "winProb": 0.2039,
+              "ev": 2.042,
+              "oddsAtPredict": 13.5,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            },
+            {
+              "date": "2026.11.30",
+              "place": "東京",
+              "race": "9",
+              "raceName": "ベゴニア･1勝",
+              "cls": "1勝",
+              "dist": "芝1600",
+              "postTime": "14:15",
+              "number": 3,
+              "name": "イッソス",
+              "winProb": 0.22329999999999997,
+              "ev": 2.121,
+              "oddsAtPredict": 12.8,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            }
+          ],
+          "revealedAt": "2026-11-30 17:43:21 JST"
         },
         {
           "v": 2,
@@ -7306,8 +7340,42 @@
           "hash": "47a2e6912066ca157020827246353e550c2a4d05e4779ffe3a5fd69015be8227",
           "evMin": 1.2,
           "pickCount": 2,
-          "revealed": false,
-          "picks": null
+          "revealed": true,
+          "picks": [
+            {
+              "date": "2026.11.30",
+              "place": "東京",
+              "race": "5",
+              "raceName": "新馬",
+              "cls": "新馬",
+              "dist": "芝1800",
+              "postTime": "12:15",
+              "number": 2,
+              "name": "ブルーマーブル",
+              "winProb": 0.2039,
+              "ev": 2.012,
+              "oddsAtPredict": 13.3,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            },
+            {
+              "date": "2026.11.30",
+              "place": "東京",
+              "race": "9",
+              "raceName": "ベゴニア･1勝",
+              "cls": "1勝",
+              "dist": "芝1600",
+              "postTime": "14:15",
+              "number": 3,
+              "name": "イッソス",
+              "winProb": 0.22329999999999997,
+              "ev": 2.121,
+              "oddsAtPredict": 12.8,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            }
+          ],
+          "revealedAt": "2026-11-30 17:43:21 JST"
         },
         {
           "v": 3,
@@ -7316,8 +7384,42 @@
           "hash": "e4718b2e3ecec852f940ca06886aa008ad6677f187add96b3419014c8ab8972e",
           "evMin": 1.2,
           "pickCount": 2,
-          "revealed": false,
-          "picks": null
+          "revealed": true,
+          "picks": [
+            {
+              "date": "2026.11.30",
+              "place": "東京",
+              "race": "5",
+              "raceName": "新馬",
+              "cls": "新馬",
+              "dist": "芝1800",
+              "postTime": "12:15",
+              "number": 2,
+              "name": "ブルーマーブル",
+              "winProb": 0.2039,
+              "ev": 2.194,
+              "oddsAtPredict": 14.5,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            },
+            {
+              "date": "2026.11.30",
+              "place": "東京",
+              "race": "9",
+              "raceName": "ベゴニア･1勝",
+              "cls": "1勝",
+              "dist": "芝1600",
+              "postTime": "14:15",
+              "number": 3,
+              "name": "イッソス",
+              "winProb": 0.22329999999999997,
+              "ev": 2.137,
+              "oddsAtPredict": 12.9,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            }
+          ],
+          "revealedAt": "2026-11-30 17:43:21 JST"
         },
         {
           "v": 4,
@@ -7326,8 +7428,42 @@
           "hash": "7bf6d97e18aa8428087c595369cfac6b3b2b37e20652210288526b02a171e31d",
           "evMin": 1.2,
           "pickCount": 2,
-          "revealed": false,
-          "picks": null
+          "revealed": true,
+          "picks": [
+            {
+              "date": "2026.11.30",
+              "place": "東京",
+              "race": "5",
+              "raceName": "新馬",
+              "cls": "新馬",
+              "dist": "芝1800",
+              "postTime": "12:15",
+              "number": 2,
+              "name": "ブルーマーブル",
+              "winProb": 0.2039,
+              "ev": 2.3,
+              "oddsAtPredict": 15.2,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            },
+            {
+              "date": "2026.11.30",
+              "place": "東京",
+              "race": "9",
+              "raceName": "ベゴニア･1勝",
+              "cls": "1勝",
+              "dist": "芝1600",
+              "postTime": "14:15",
+              "number": 3,
+              "name": "イッソス",
+              "winProb": 0.22329999999999997,
+              "ev": 2.27,
+              "oddsAtPredict": 13.7,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            }
+          ],
+          "revealedAt": "2026-11-30 17:43:21 JST"
         },
         {
           "v": 5,
@@ -7336,8 +7472,42 @@
           "hash": "63528ef56d1c4a186a003e79a07e89d4f1685e068b7bf8c36001f72c74ae029a",
           "evMin": 1.2,
           "pickCount": 2,
-          "revealed": false,
-          "picks": null
+          "revealed": true,
+          "picks": [
+            {
+              "date": "2026.11.30",
+              "place": "東京",
+              "race": "5",
+              "raceName": "新馬",
+              "cls": "新馬",
+              "dist": "芝1800",
+              "postTime": "12:15",
+              "number": 2,
+              "name": "ブルーマーブル",
+              "winProb": 0.2115,
+              "ev": 2.135,
+              "oddsAtPredict": 13.6,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            },
+            {
+              "date": "2026.11.30",
+              "place": "東京",
+              "race": "9",
+              "raceName": "ベゴニア･1勝",
+              "cls": "1勝",
+              "dist": "芝1600",
+              "postTime": "14:15",
+              "number": 3,
+              "name": "イッソス",
+              "winProb": 0.22329999999999997,
+              "ev": 2.319,
+              "oddsAtPredict": 14,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            }
+          ],
+          "revealedAt": "2026-11-30 17:43:21 JST"
         },
         {
           "v": 6,
@@ -7346,8 +7516,42 @@
           "hash": "e8b1b25f235a62307eaee6bd7457c0071e2663427959d9586ad76f97fa45506f",
           "evMin": 1.2,
           "pickCount": 2,
-          "revealed": false,
-          "picks": null
+          "revealed": true,
+          "picks": [
+            {
+              "date": "2026.11.30",
+              "place": "東京",
+              "race": "5",
+              "raceName": "新馬",
+              "cls": "新馬",
+              "dist": "芝1800",
+              "postTime": "12:15",
+              "number": 2,
+              "name": "ブルーマーブル",
+              "winProb": 0.2115,
+              "ev": 2.088,
+              "oddsAtPredict": 13.3,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            },
+            {
+              "date": "2026.11.30",
+              "place": "東京",
+              "race": "9",
+              "raceName": "ベゴニア･1勝",
+              "cls": "1勝",
+              "dist": "芝1600",
+              "postTime": "14:15",
+              "number": 3,
+              "name": "イッソス",
+              "winProb": 0.22329999999999997,
+              "ev": 2.303,
+              "oddsAtPredict": 13.9,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            }
+          ],
+          "revealedAt": "2026-11-30 17:43:21 JST"
         },
         {
           "v": 7,
@@ -7356,8 +7560,42 @@
           "hash": "0f1ed30e50c71abf1f94de6186474122e43cd2014195a35733f4b58bcf21db56",
           "evMin": 1.2,
           "pickCount": 2,
-          "revealed": false,
-          "picks": null
+          "revealed": true,
+          "picks": [
+            {
+              "date": "2026.11.30",
+              "place": "東京",
+              "race": "5",
+              "raceName": "新馬",
+              "cls": "新馬",
+              "dist": "芝1800",
+              "postTime": "12:15",
+              "number": 2,
+              "name": "ブルーマーブル",
+              "winProb": 0.2115,
+              "ev": 2.135,
+              "oddsAtPredict": 13.6,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            },
+            {
+              "date": "2026.11.30",
+              "place": "東京",
+              "race": "9",
+              "raceName": "ベゴニア･1勝",
+              "cls": "1勝",
+              "dist": "芝1600",
+              "postTime": "14:15",
+              "number": 3,
+              "name": "イッソス",
+              "winProb": 0.22329999999999997,
+              "ev": 2.353,
+              "oddsAtPredict": 14.2,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            }
+          ],
+          "revealedAt": "2026-11-30 17:43:21 JST"
         },
         {
           "v": 8,
@@ -7366,8 +7604,42 @@
           "hash": "63542e150e217fc62fa3bce1009b3ba0079568cf36fd8d449b1e8f46950f5fa0",
           "evMin": 1.2,
           "pickCount": 2,
-          "revealed": false,
-          "picks": null
+          "revealed": true,
+          "picks": [
+            {
+              "date": "2026.11.30",
+              "place": "東京",
+              "race": "5",
+              "raceName": "新馬",
+              "cls": "新馬",
+              "dist": "芝1800",
+              "postTime": "12:15",
+              "number": 2,
+              "name": "ブルーマーブル",
+              "winProb": 0.2115,
+              "ev": 2.135,
+              "oddsAtPredict": 13.6,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            },
+            {
+              "date": "2026.11.30",
+              "place": "東京",
+              "race": "9",
+              "raceName": "ベゴニア･1勝",
+              "cls": "1勝",
+              "dist": "芝1600",
+              "postTime": "14:15",
+              "number": 3,
+              "name": "イッソス",
+              "winProb": 0.22329999999999997,
+              "ev": 2.419,
+              "oddsAtPredict": 14.6,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            }
+          ],
+          "revealedAt": "2026-11-30 17:43:21 JST"
         },
         {
           "v": 9,
@@ -7376,8 +7648,42 @@
           "hash": "4c89e1b574100cd60d20f128884216cbf90c12aac16b75ee05262afe2ce62e16",
           "evMin": 1.2,
           "pickCount": 2,
-          "revealed": false,
-          "picks": null
+          "revealed": true,
+          "picks": [
+            {
+              "date": "2026.11.30",
+              "place": "東京",
+              "race": "5",
+              "raceName": "新馬",
+              "cls": "新馬",
+              "dist": "芝1800",
+              "postTime": "12:15",
+              "number": 2,
+              "name": "ブルーマーブル",
+              "winProb": 0.2115,
+              "ev": 2.135,
+              "oddsAtPredict": 13.6,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            },
+            {
+              "date": "2026.11.30",
+              "place": "東京",
+              "race": "9",
+              "raceName": "ベゴニア･1勝",
+              "cls": "1勝",
+              "dist": "芝1600",
+              "postTime": "14:15",
+              "number": 3,
+              "name": "イッソス",
+              "winProb": 0.2183,
+              "ev": 2.527,
+              "oddsAtPredict": 15.6,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            }
+          ],
+          "revealedAt": "2026-11-30 17:43:21 JST"
         },
         {
           "v": 10,
@@ -7386,8 +7692,42 @@
           "hash": "da867c915844fd9d835e169cd41ff74897718575a389927b598676934ae81d2b",
           "evMin": 1.2,
           "pickCount": 2,
-          "revealed": false,
-          "picks": null
+          "revealed": true,
+          "picks": [
+            {
+              "date": "2026.11.30",
+              "place": "東京",
+              "race": "5",
+              "raceName": "新馬",
+              "cls": "新馬",
+              "dist": "芝1800",
+              "postTime": "12:15",
+              "number": 2,
+              "name": "ブルーマーブル",
+              "winProb": 0.2115,
+              "ev": 2.135,
+              "oddsAtPredict": 13.6,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            },
+            {
+              "date": "2026.11.30",
+              "place": "東京",
+              "race": "9",
+              "raceName": "ベゴニア･1勝",
+              "cls": "1勝",
+              "dist": "芝1600",
+              "postTime": "14:15",
+              "number": 3,
+              "name": "イッソス",
+              "winProb": 0.2183,
+              "ev": 2.802,
+              "oddsAtPredict": 17.3,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            }
+          ],
+          "revealedAt": "2026-11-30 17:43:21 JST"
         },
         {
           "v": 11,
@@ -7396,64 +7736,185 @@
           "hash": "0abfc650ba163ac8f65c0bd2fc96642c296423793e139e6f1c52d970aac1acd6",
           "evMin": 1.2,
           "pickCount": 2,
-          "revealed": false,
-          "picks": null
+          "revealed": true,
+          "picks": [
+            {
+              "date": "2026.11.30",
+              "place": "東京",
+              "race": "5",
+              "raceName": "新馬",
+              "cls": "新馬",
+              "dist": "芝1800",
+              "postTime": "12:15",
+              "number": 2,
+              "name": "ブルーマーブル",
+              "winProb": 0.2115,
+              "ev": 2.135,
+              "oddsAtPredict": 13.6,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            },
+            {
+              "date": "2026.11.30",
+              "place": "東京",
+              "race": "9",
+              "raceName": "ベゴニア･1勝",
+              "cls": "1勝",
+              "dist": "芝1600",
+              "postTime": "14:15",
+              "number": 3,
+              "name": "イッソス",
+              "winProb": 0.2183,
+              "ev": 1.754,
+              "oddsAtPredict": 9.8,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            }
+          ],
+          "revealedAt": "2026-11-30 17:43:21 JST"
         }
       ],
-      "result": null
+      "result": {
+        "all": {
+          "bets": 2,
+          "hits": 0,
+          "hitRate": 0,
+          "top3": 1,
+          "top3Rate": 0.5,
+          "stake": 200,
+          "ret": 0,
+          "roi": 0
+        },
+        "adv": {
+          "bets": 1,
+          "hits": 0,
+          "hitRate": 0,
+          "top3": 0,
+          "top3Rate": 0,
+          "stake": 100,
+          "ret": 0,
+          "roi": 0
+        },
+        "myAll": {
+          "bets": 2,
+          "hits": 0,
+          "hitRate": 0,
+          "top3": 1,
+          "top3Rate": 0.5,
+          "stake": 200,
+          "ret": 0,
+          "roi": 0
+        },
+        "myAdv": {
+          "bets": 1,
+          "hits": 0,
+          "hitRate": 0,
+          "top3": 0,
+          "top3Rate": 0,
+          "stake": 100,
+          "ret": 0,
+          "roi": 0
+        },
+        "skipped": 0,
+        "added": 0,
+        "unknown": 0
+      },
+      "official": {
+        "picks": [
+          {
+            "date": "2026.11.30",
+            "place": "東京",
+            "race": "5",
+            "raceName": "新馬",
+            "cls": "新馬",
+            "dist": "芝1800",
+            "postTime": "12:15",
+            "number": 2,
+            "name": "ブルーマーブル",
+            "winProb": 0.2115,
+            "ev": 2.088,
+            "oddsAtPredict": 13.3,
+            "aiRank": 1,
+            "mark": "★推奨 [AI1位 EV1.2超]",
+            "fromVersion": 6,
+            "finish": 2,
+            "payout": 0
+          },
+          {
+            "date": "2026.11.30",
+            "place": "東京",
+            "race": "9",
+            "raceName": "ベゴニア･1勝",
+            "cls": "1勝",
+            "dist": "芝1600",
+            "postTime": "14:15",
+            "number": 3,
+            "name": "イッソス",
+            "winProb": 0.2183,
+            "ev": 2.802,
+            "oddsAtPredict": 17.3,
+            "aiRank": 1,
+            "mark": "★推奨 [AI1位 EV1.2超]",
+            "fromVersion": 10,
+            "finish": 4,
+            "payout": 0
+          }
+        ],
+        "unknownPostTime": 0
+      }
     }
   ],
   "summary": {
     "all": {
-      "days": 20,
-      "bets": 57,
+      "days": 21,
+      "bets": 59,
       "hits": 10,
-      "top3": 23,
-      "stake": 5700,
+      "top3": 24,
+      "stake": 5900,
       "ret": 5040,
-      "hitRate": 0.17543859649122806,
-      "top3Rate": 0.40350877192982454,
-      "roi": 0.8842105263157894
+      "hitRate": 0.1694915254237288,
+      "top3Rate": 0.4067796610169492,
+      "roi": 0.8542372881355932
     },
     "adv": {
-      "days": 18,
-      "bets": 34,
+      "days": 19,
+      "bets": 35,
       "hits": 8,
       "top3": 16,
-      "stake": 3400,
+      "stake": 3500,
       "ret": 3910,
-      "hitRate": 0.23529411764705882,
-      "top3Rate": 0.47058823529411764,
-      "roi": 1.15
+      "hitRate": 0.22857142857142856,
+      "top3Rate": 0.45714285714285713,
+      "roi": 1.1171428571428572
     },
     "myAll": {
-      "days": 20,
-      "bets": 54,
+      "days": 21,
+      "bets": 56,
       "hits": 10,
-      "top3": 23,
-      "stake": 5400,
+      "top3": 24,
+      "stake": 5600,
       "ret": 5040,
-      "hitRate": 0.18518518518518517,
-      "top3Rate": 0.42592592592592593,
-      "roi": 0.9333333333333333
+      "hitRate": 0.17857142857142858,
+      "top3Rate": 0.42857142857142855,
+      "roi": 0.9
     },
     "myAdv": {
-      "days": 18,
-      "bets": 34,
+      "days": 19,
+      "bets": 35,
       "hits": 8,
       "top3": 16,
-      "stake": 3400,
+      "stake": 3500,
       "ret": 3910,
-      "hitRate": 0.23529411764705882,
-      "top3Rate": 0.47058823529411764,
-      "roi": 1.15
+      "hitRate": 0.22857142857142856,
+      "top3Rate": 0.45714285714285713,
+      "roi": 1.1171428571428572
     },
     "skipped": 4,
     "added": 1,
     "evMin": 1.2,
     "aiRank": 1,
     "stakePerBet": 100,
-    "updatedAt": "2026-11-29 17:43:59 JST"
+    "updatedAt": "2026-11-30 17:43:21 JST"
   },
   "worldlog": [
     {
