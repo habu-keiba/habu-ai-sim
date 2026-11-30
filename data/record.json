@@ -7368,6 +7368,16 @@
           "pickCount": 2,
           "revealed": false,
           "picks": null
+        },
+        {
+          "v": 9,
+          "committedAt": "2026-11-30 13:36:52 JST",
+          "committedMin": 816,
+          "hash": "4c89e1b574100cd60d20f128884216cbf90c12aac16b75ee05262afe2ce62e16",
+          "evMin": 1.2,
+          "pickCount": 2,
+          "revealed": false,
+          "picks": null
         }
       ],
       "result": null
