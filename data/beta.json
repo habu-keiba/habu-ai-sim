@@ -498,6 +498,24 @@
     "void": 0,
     "wait": 0
    }
+  },
+  {
+   "date": "2026-11-30",
+   "settled": false,
+   "revealed": false,
+   "entries": [
+    {
+     "no": 1,
+     "recordedAt": "2026-11-30 15:19:18 JST",
+     "hash": "17beab8465b37c1522d310ebbd916fdbba60e6d95cce6abb7f038133fc554d6b"
+    }
+   ],
+   "result": {
+    "bets": 0,
+    "ret": 0,
+    "void": 0,
+    "wait": 1
+   }
   }
  ],
  "summary": {
@@ -507,5 +525,5 @@
   "ret": 11290.0,
   "roi": 1.3938271604938273
  },
- "updatedAt": "2026-11-29 17:44:03 JST"
+ "updatedAt": "2026-11-30 15:19:18 JST"
 }
