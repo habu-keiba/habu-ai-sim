@@ -7873,8 +7873,58 @@
           "hash": "a71b3e4de0d3bd2779228766307f34b87fef245adb8f2b585ce3b2993180b453",
           "evMin": 1.2,
           "pickCount": 3,
-          "revealed": false,
-          "picks": null
+          "revealed": true,
+          "picks": [
+            {
+              "date": "2026.12.05",
+              "place": "阪神",
+              "race": "2",
+              "raceName": "未勝利・牝*",
+              "cls": "未勝利",
+              "dist": "芝1600",
+              "postTime": "10:20",
+              "number": 12,
+              "name": "ハニーベル",
+              "winProb": 0.2846,
+              "ev": 1.494,
+              "oddsAtPredict": 6.4,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            },
+            {
+              "date": "2026.12.05",
+              "place": "阪神",
+              "race": "5",
+              "raceName": "新馬",
+              "cls": "新馬",
+              "dist": "芝2000",
+              "postTime": "12:10",
+              "number": 4,
+              "name": "エアヘンドリックス",
+              "winProb": 0.2968,
+              "ev": 1.655,
+              "oddsAtPredict": 6.8,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            },
+            {
+              "date": "2026.12.05",
+              "place": "中京",
+              "race": "12",
+              "raceName": "１勝ｸﾗｽ",
+              "cls": "1勝",
+              "dist": "芝1400",
+              "postTime": "16:00",
+              "number": 1,
+              "name": "フロンティエール",
+              "winProb": 0.2146,
+              "ev": 1.513,
+              "oddsAtPredict": 8.6,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            }
+          ],
+          "revealedAt": "2026-12-05 19:33:26 JST"
         },
         {
           "v": 2,
@@ -7883,8 +7933,58 @@
           "hash": "da46845c39a4d3b1dbebfdd30fb029242e9221836bac3e62a82b0f3447894282",
           "evMin": 1.2,
           "pickCount": 3,
-          "revealed": false,
-          "picks": null
+          "revealed": true,
+          "picks": [
+            {
+              "date": "2026.12.05",
+              "place": "阪神",
+              "race": "2",
+              "raceName": "未勝利・牝*",
+              "cls": "未勝利",
+              "dist": "芝1600",
+              "postTime": "10:20",
+              "number": 12,
+              "name": "ハニーベル",
+              "winProb": 0.3119,
+              "ev": 1.765,
+              "oddsAtPredict": 6.9,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            },
+            {
+              "date": "2026.12.05",
+              "place": "阪神",
+              "race": "5",
+              "raceName": "新馬",
+              "cls": "新馬",
+              "dist": "芝2000",
+              "postTime": "12:10",
+              "number": 4,
+              "name": "エアヘンドリックス",
+              "winProb": 0.2968,
+              "ev": 1.582,
+              "oddsAtPredict": 6.5,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            },
+            {
+              "date": "2026.12.05",
+              "place": "中京",
+              "race": "12",
+              "raceName": "１勝ｸﾗｽ",
+              "cls": "1勝",
+              "dist": "芝1400",
+              "postTime": "16:00",
+              "number": 1,
+              "name": "フロンティエール",
+              "winProb": 0.2146,
+              "ev": 1.496,
+              "oddsAtPredict": 8.5,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            }
+          ],
+          "revealedAt": "2026-12-05 19:33:26 JST"
         },
         {
           "v": 3,
@@ -7893,8 +7993,58 @@
           "hash": "27584ae5a2c04cc2f0c0a1b8b1454db85b9b1efa815639da3c5988d0e75a961d",
           "evMin": 1.2,
           "pickCount": 3,
-          "revealed": false,
-          "picks": null
+          "revealed": true,
+          "picks": [
+            {
+              "date": "2026.12.05",
+              "place": "阪神",
+              "race": "2",
+              "raceName": "未勝利・牝*",
+              "cls": "未勝利",
+              "dist": "芝1600",
+              "postTime": "10:20",
+              "number": 12,
+              "name": "ハニーベル",
+              "winProb": 0.3119,
+              "ev": 1.662,
+              "oddsAtPredict": 6.5,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            },
+            {
+              "date": "2026.12.05",
+              "place": "阪神",
+              "race": "5",
+              "raceName": "新馬",
+              "cls": "新馬",
+              "dist": "芝2000",
+              "postTime": "12:10",
+              "number": 4,
+              "name": "エアヘンドリックス",
+              "winProb": 0.2968,
+              "ev": 1.436,
+              "oddsAtPredict": 5.9,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            },
+            {
+              "date": "2026.12.05",
+              "place": "中京",
+              "race": "12",
+              "raceName": "１勝ｸﾗｽ",
+              "cls": "1勝",
+              "dist": "芝1400",
+              "postTime": "16:00",
+              "number": 1,
+              "name": "フロンティエール",
+              "winProb": 0.2146,
+              "ev": 1.478,
+              "oddsAtPredict": 8.4,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            }
+          ],
+          "revealedAt": "2026-12-05 19:33:26 JST"
         },
         {
           "v": 4,
@@ -7903,8 +8053,74 @@
           "hash": "611b6c43c3d619ba1f21121d63cb388d5e609bbe262c81e31f4a82a8264a8c43",
           "evMin": 1.2,
           "pickCount": 4,
-          "revealed": false,
-          "picks": null
+          "revealed": true,
+          "picks": [
+            {
+              "date": "2026.12.05",
+              "place": "阪神",
+              "race": "2",
+              "raceName": "未勝利・牝*",
+              "cls": "未勝利",
+              "dist": "芝1600",
+              "postTime": "10:20",
+              "number": 12,
+              "name": "ハニーベル",
+              "winProb": 0.3119,
+              "ev": 1.509,
+              "oddsAtPredict": 5.9,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            },
+            {
+              "date": "2026.12.05",
+              "place": "阪神",
+              "race": "5",
+              "raceName": "新馬",
+              "cls": "新馬",
+              "dist": "芝2000",
+              "postTime": "12:10",
+              "number": 4,
+              "name": "エアヘンドリックス",
+              "winProb": 0.2968,
+              "ev": 1.387,
+              "oddsAtPredict": 5.7,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            },
+            {
+              "date": "2026.12.05",
+              "place": "中京",
+              "race": "12",
+              "raceName": "１勝ｸﾗｽ",
+              "cls": "1勝",
+              "dist": "芝1400",
+              "postTime": "16:00",
+              "number": 1,
+              "name": "フロンティエール",
+              "winProb": 0.2146,
+              "ev": 1.478,
+              "oddsAtPredict": 8.4,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            },
+            {
+              "date": "2026.12.05",
+              "place": "中山",
+              "race": "12",
+              "raceName": "２勝ｸﾗｽ",
+              "cls": "2勝",
+              "dist": "芝1200",
+              "postTime": "16:20",
+              "number": 4,
+              "name": "リヴァイ",
+              "winProb": 0.3379,
+              "ev": 1.207,
+              "oddsAtPredict": 4.4,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            }
+          ],
+          "revealedAt": "2026-12-05 19:33:26 JST"
         },
         {
           "v": 5,
@@ -7913,8 +8129,74 @@
           "hash": "77653236c27ad5d00184650e78864d3ff3066171cba1fd69b4843b8e85aded6d",
           "evMin": 1.2,
           "pickCount": 4,
-          "revealed": false,
-          "picks": null
+          "revealed": true,
+          "picks": [
+            {
+              "date": "2026.12.05",
+              "place": "阪神",
+              "race": "2",
+              "raceName": "未勝利・牝*",
+              "cls": "未勝利",
+              "dist": "芝1600",
+              "postTime": "10:20",
+              "number": 12,
+              "name": "ハニーベル",
+              "winProb": 0.3119,
+              "ev": 1.509,
+              "oddsAtPredict": 5.9,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            },
+            {
+              "date": "2026.12.05",
+              "place": "阪神",
+              "race": "5",
+              "raceName": "新馬",
+              "cls": "新馬",
+              "dist": "芝2000",
+              "postTime": "12:10",
+              "number": 4,
+              "name": "エアヘンドリックス",
+              "winProb": 0.2968,
+              "ev": 1.387,
+              "oddsAtPredict": 5.7,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            },
+            {
+              "date": "2026.12.05",
+              "place": "中京",
+              "race": "12",
+              "raceName": "１勝ｸﾗｽ",
+              "cls": "1勝",
+              "dist": "芝1400",
+              "postTime": "16:00",
+              "number": 1,
+              "name": "フロンティエール",
+              "winProb": 0.2146,
+              "ev": 1.513,
+              "oddsAtPredict": 8.6,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            },
+            {
+              "date": "2026.12.05",
+              "place": "中山",
+              "race": "12",
+              "raceName": "２勝ｸﾗｽ",
+              "cls": "2勝",
+              "dist": "芝1200",
+              "postTime": "16:20",
+              "number": 4,
+              "name": "リヴァイ",
+              "winProb": 0.3379,
+              "ev": 1.207,
+              "oddsAtPredict": 4.4,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            }
+          ],
+          "revealedAt": "2026-12-05 19:33:26 JST"
         },
         {
           "v": 6,
@@ -7923,64 +8205,255 @@
           "hash": "bc9c757f9199f583b5bfc0577824c94be7e758fe2384f8b6f96cf8dc8ba72b5f",
           "evMin": 1.2,
           "pickCount": 4,
-          "revealed": false,
-          "picks": null
+          "revealed": true,
+          "picks": [
+            {
+              "date": "2026.12.05",
+              "place": "阪神",
+              "race": "2",
+              "raceName": "未勝利・牝*",
+              "cls": "未勝利",
+              "dist": "芝1600",
+              "postTime": "10:20",
+              "number": 12,
+              "name": "ハニーベル",
+              "winProb": 0.3119,
+              "ev": 1.509,
+              "oddsAtPredict": 5.9,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            },
+            {
+              "date": "2026.12.05",
+              "place": "阪神",
+              "race": "5",
+              "raceName": "新馬",
+              "cls": "新馬",
+              "dist": "芝2000",
+              "postTime": "12:10",
+              "number": 4,
+              "name": "エアヘンドリックス",
+              "winProb": 0.2875,
+              "ev": 1.415,
+              "oddsAtPredict": 6,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            },
+            {
+              "date": "2026.12.05",
+              "place": "中京",
+              "race": "12",
+              "raceName": "１勝ｸﾗｽ",
+              "cls": "1勝",
+              "dist": "芝1400",
+              "postTime": "16:00",
+              "number": 1,
+              "name": "フロンティエール",
+              "winProb": 0.2146,
+              "ev": 1.408,
+              "oddsAtPredict": 8,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            },
+            {
+              "date": "2026.12.05",
+              "place": "中山",
+              "race": "12",
+              "raceName": "２勝ｸﾗｽ",
+              "cls": "2勝",
+              "dist": "芝1200",
+              "postTime": "16:20",
+              "number": 4,
+              "name": "リヴァイ",
+              "winProb": 0.3379,
+              "ev": 1.207,
+              "oddsAtPredict": 4.4,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            }
+          ],
+          "revealedAt": "2026-12-05 19:33:26 JST"
         }
       ],
-      "result": null
+      "result": {
+        "all": {
+          "bets": 4,
+          "hits": 1,
+          "hitRate": 0.25,
+          "top3": 3,
+          "top3Rate": 0.75,
+          "stake": 400,
+          "ret": 410,
+          "roi": 1.025
+        },
+        "adv": {
+          "bets": 2,
+          "hits": 0,
+          "hitRate": 0,
+          "top3": 2,
+          "top3Rate": 1,
+          "stake": 200,
+          "ret": 0,
+          "roi": 0
+        },
+        "myAll": {
+          "bets": 4,
+          "hits": 1,
+          "hitRate": 0.25,
+          "top3": 3,
+          "top3Rate": 0.75,
+          "stake": 400,
+          "ret": 410,
+          "roi": 1.025
+        },
+        "myAdv": {
+          "bets": 2,
+          "hits": 0,
+          "hitRate": 0,
+          "top3": 2,
+          "top3Rate": 1,
+          "stake": 200,
+          "ret": 0,
+          "roi": 0
+        },
+        "skipped": 0,
+        "added": 0,
+        "unknown": 0
+      },
+      "official": {
+        "picks": [
+          {
+            "date": "2026.12.05",
+            "place": "阪神",
+            "race": "2",
+            "raceName": "未勝利・牝*",
+            "cls": "未勝利",
+            "dist": "芝1600",
+            "postTime": "10:20",
+            "number": 12,
+            "name": "ハニーベル",
+            "winProb": 0.3119,
+            "ev": 1.662,
+            "oddsAtPredict": 6.5,
+            "aiRank": 1,
+            "mark": "★推奨 [AI1位 EV1.2超]",
+            "fromVersion": 3,
+            "finish": 6,
+            "payout": 0
+          },
+          {
+            "date": "2026.12.05",
+            "place": "阪神",
+            "race": "5",
+            "raceName": "新馬",
+            "cls": "新馬",
+            "dist": "芝2000",
+            "postTime": "12:10",
+            "number": 4,
+            "name": "エアヘンドリックス",
+            "winProb": 0.2875,
+            "ev": 1.415,
+            "oddsAtPredict": 6,
+            "aiRank": 1,
+            "mark": "★推奨 [AI1位 EV1.2超]",
+            "fromVersion": 6,
+            "finish": 1,
+            "payout": 410
+          },
+          {
+            "date": "2026.12.05",
+            "place": "中京",
+            "race": "12",
+            "raceName": "１勝ｸﾗｽ",
+            "cls": "1勝",
+            "dist": "芝1400",
+            "postTime": "16:00",
+            "number": 1,
+            "name": "フロンティエール",
+            "winProb": 0.2146,
+            "ev": 1.408,
+            "oddsAtPredict": 8,
+            "aiRank": 1,
+            "mark": "★推奨 [AI1位 EV1.2超]",
+            "fromVersion": 6,
+            "finish": 2,
+            "payout": 0
+          },
+          {
+            "date": "2026.12.05",
+            "place": "中山",
+            "race": "12",
+            "raceName": "２勝ｸﾗｽ",
+            "cls": "2勝",
+            "dist": "芝1200",
+            "postTime": "16:20",
+            "number": 4,
+            "name": "リヴァイ",
+            "winProb": 0.3379,
+            "ev": 1.207,
+            "oddsAtPredict": 4.4,
+            "aiRank": 1,
+            "mark": "★推奨 [AI1位 EV1.2超]",
+            "fromVersion": 6,
+            "finish": 3,
+            "payout": 0
+          }
+        ],
+        "unknownPostTime": 0
+      }
     }
   ],
   "summary": {
     "all": {
-      "days": 21,
-      "bets": 59,
-      "hits": 10,
-      "top3": 24,
-      "stake": 5900,
-      "ret": 5040,
-      "hitRate": 0.1694915254237288,
-      "top3Rate": 0.4067796610169492,
-      "roi": 0.8542372881355932
+      "days": 22,
+      "bets": 63,
+      "hits": 11,
+      "top3": 27,
+      "stake": 6300,
+      "ret": 5450,
+      "hitRate": 0.1746031746031746,
+      "top3Rate": 0.42857142857142855,
+      "roi": 0.8650793650793651
     },
     "adv": {
-      "days": 19,
-      "bets": 35,
+      "days": 20,
+      "bets": 37,
       "hits": 8,
-      "top3": 16,
-      "stake": 3500,
+      "top3": 18,
+      "stake": 3700,
       "ret": 3910,
-      "hitRate": 0.22857142857142856,
-      "top3Rate": 0.45714285714285713,
-      "roi": 1.1171428571428572
+      "hitRate": 0.21621621621621623,
+      "top3Rate": 0.4864864864864865,
+      "roi": 1.0567567567567568
     },
     "myAll": {
-      "days": 21,
-      "bets": 56,
-      "hits": 10,
-      "top3": 24,
-      "stake": 5600,
-      "ret": 5040,
-      "hitRate": 0.17857142857142858,
-      "top3Rate": 0.42857142857142855,
-      "roi": 0.9
+      "days": 22,
+      "bets": 60,
+      "hits": 11,
+      "top3": 27,
+      "stake": 6000,
+      "ret": 5450,
+      "hitRate": 0.18333333333333332,
+      "top3Rate": 0.45,
+      "roi": 0.9083333333333333
     },
     "myAdv": {
-      "days": 19,
-      "bets": 35,
+      "days": 20,
+      "bets": 37,
       "hits": 8,
-      "top3": 16,
-      "stake": 3500,
+      "top3": 18,
+      "stake": 3700,
       "ret": 3910,
-      "hitRate": 0.22857142857142856,
-      "top3Rate": 0.45714285714285713,
-      "roi": 1.1171428571428572
+      "hitRate": 0.21621621621621623,
+      "top3Rate": 0.4864864864864865,
+      "roi": 1.0567567567567568
     },
     "skipped": 4,
     "added": 1,
     "evMin": 1.2,
     "aiRank": 1,
     "stakePerBet": 100,
-    "updatedAt": "2026-11-30 17:43:21 JST"
+    "updatedAt": "2026-12-05 19:33:27 JST"
   },
   "worldlog": [
     {
@@ -8298,6 +8771,73 @@
       "postRace": false,
       "datHash": "473f82006549fbed26b2396d3520691e724b5bbee4a8ce915cfc34830f441c57",
       "datFile": "data/worlds/2026-11-29_473f8200.dat"
+    },
+    {
+      "date": "2026-12-05",
+      "place": "阪神",
+      "race": 11,
+      "raceName": "鳴尾記念",
+      "grade": "G3",
+      "dist": 1800,
+      "top3": [
+        {
+          "number": 5,
+          "name": "レディネス",
+          "waku": 3
+        },
+        {
+          "number": 1,
+          "name": "ホウオウビスケッツ",
+          "waku": 1
+        },
+        {
+          "number": 10,
+          "name": "ヤマニンブークリエ",
+          "waku": 5
+        }
+      ],
+      "worlds": [],
+      "worldCount": 1000,
+      "payout3t": 547600,
+      "createdAt": "2026-12-04T08:14:41.124Z",
+      "postRace": false,
+      "datHash": "f4d55bc76532b49e2bcf1b3e470b9b8c4f7734f232f791839039fbce1e7a46c3",
+      "datFile": "data/worlds/2026-12-05_f4d55bc7.dat"
+    },
+    {
+      "date": "2026-12-05",
+      "place": "中山",
+      "race": 11,
+      "raceName": "ステイヤ",
+      "grade": "G2",
+      "dist": 3600,
+      "top3": [
+        {
+          "number": 9,
+          "name": "ローシャムパーク",
+          "waku": 5
+        },
+        {
+          "number": 8,
+          "name": "チャックネイト",
+          "waku": 5
+        },
+        {
+          "number": 12,
+          "name": "パンジャ",
+          "waku": 7
+        }
+      ],
+      "worlds": [
+        477,
+        725
+      ],
+      "worldCount": 1000,
+      "payout3t": 111850,
+      "createdAt": "2026-12-04T08:14:41.124Z",
+      "postRace": false,
+      "datHash": "f4d55bc76532b49e2bcf1b3e470b9b8c4f7734f232f791839039fbce1e7a46c3",
+      "datFile": "data/worlds/2026-12-05_f4d55bc7.dat"
     }
   ],
   "excluded": [
