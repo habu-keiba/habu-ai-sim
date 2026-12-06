@@ -8401,6 +8401,22 @@
         ],
         "unknownPostTime": 0
       }
+    },
+    {
+      "date": "2026-12-06",
+      "versions": [
+        {
+          "v": 1,
+          "committedAt": "2026-12-06 09:07:30 JST",
+          "committedMin": 547,
+          "hash": "b82dea9362db54cfce534ac67b4ec2d8cb9a90ab70eb7758eeb7a29ff6a0ba14",
+          "evMin": 1.2,
+          "pickCount": 6,
+          "revealed": false,
+          "picks": null
+        }
+      ],
+      "result": null
     }
   ],
   "summary": {
