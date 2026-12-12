@@ -9466,8 +9466,42 @@
           "hash": "ea0c3a1710caa5e52749277b937195c1d2e7f63f51b290ffe6f5260378db8479",
           "evMin": 1.2,
           "pickCount": 2,
-          "revealed": false,
-          "picks": null
+          "revealed": true,
+          "picks": [
+            {
+              "date": "2026.12.12",
+              "place": "阪神",
+              "race": "9",
+              "raceName": "エリカ賞･1勝",
+              "cls": "1勝",
+              "dist": "芝2000",
+              "postTime": "14:05",
+              "number": 11,
+              "name": "ガリアルダ",
+              "winProb": 0.2579,
+              "ev": 1.206,
+              "oddsAtPredict": 5.7,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            },
+            {
+              "date": "2026.12.12",
+              "place": "中山",
+              "race": "4",
+              "raceName": "未勝利*",
+              "cls": "未勝利",
+              "dist": "芝2000",
+              "postTime": "11:25",
+              "number": 6,
+              "name": "ジオロジー",
+              "winProb": 0.16670000000000001,
+              "ev": 2.791,
+              "oddsAtPredict": 20.6,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            }
+          ],
+          "revealedAt": "2026-12-12 17:44:22 JST"
         },
         {
           "v": 2,
@@ -9476,8 +9510,26 @@
           "hash": "8f68cbae29cfea0808112471e31eb2673bca41b5d8978342f7bfb0408c20aa59",
           "evMin": 1.2,
           "pickCount": 1,
-          "revealed": false,
-          "picks": null
+          "revealed": true,
+          "picks": [
+            {
+              "date": "2026.12.12",
+              "place": "中山",
+              "race": "4",
+              "raceName": "未勝利*",
+              "cls": "未勝利",
+              "dist": "芝2000",
+              "postTime": "11:25",
+              "number": 6,
+              "name": "ジオロジー",
+              "winProb": 0.16670000000000001,
+              "ev": 2.374,
+              "oddsAtPredict": 19.2,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            }
+          ],
+          "revealedAt": "2026-12-12 17:44:22 JST"
         },
         {
           "v": 3,
@@ -9486,8 +9538,26 @@
           "hash": "4c87ddf01991b0cda4ba7ae0c6d30dae7fbc3fdbb2846d0c6fa0b74417be92a6",
           "evMin": 1.2,
           "pickCount": 1,
-          "revealed": false,
-          "picks": null
+          "revealed": true,
+          "picks": [
+            {
+              "date": "2026.12.12",
+              "place": "中山",
+              "race": "4",
+              "raceName": "未勝利*",
+              "cls": "未勝利",
+              "dist": "芝2000",
+              "postTime": "11:25",
+              "number": 6,
+              "name": "ジオロジー",
+              "winProb": 0.16670000000000001,
+              "ev": 2.288,
+              "oddsAtPredict": 18.5,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            }
+          ],
+          "revealedAt": "2026-12-12 17:44:22 JST"
         },
         {
           "v": 4,
@@ -9496,8 +9566,26 @@
           "hash": "12f0bbae3fdc56bef21b9a301fd76fa77cb80d1ec02e1a25ce53fa44b9d4c035",
           "evMin": 1.2,
           "pickCount": 1,
-          "revealed": false,
-          "picks": null
+          "revealed": true,
+          "picks": [
+            {
+              "date": "2026.12.12",
+              "place": "中山",
+              "race": "4",
+              "raceName": "未勝利*",
+              "cls": "未勝利",
+              "dist": "芝2000",
+              "postTime": "11:25",
+              "number": 6,
+              "name": "ジオロジー",
+              "winProb": 0.1805,
+              "ev": 2.397,
+              "oddsAtPredict": 17.9,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            }
+          ],
+          "revealedAt": "2026-12-12 17:44:22 JST"
         },
         {
           "v": 5,
@@ -9506,8 +9594,26 @@
           "hash": "b56263759dbb2882eeac1b2075c33950ca893ebd8919dfc17007dc8b883fe963",
           "evMin": 1.2,
           "pickCount": 1,
-          "revealed": false,
-          "picks": null
+          "revealed": true,
+          "picks": [
+            {
+              "date": "2026.12.12",
+              "place": "中山",
+              "race": "4",
+              "raceName": "未勝利*",
+              "cls": "未勝利",
+              "dist": "芝2000",
+              "postTime": "11:25",
+              "number": 6,
+              "name": "ジオロジー",
+              "winProb": 0.1805,
+              "ev": 2.223,
+              "oddsAtPredict": 16.6,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            }
+          ],
+          "revealedAt": "2026-12-12 17:44:22 JST"
         },
         {
           "v": 6,
@@ -9516,24 +9622,92 @@
           "hash": "333718e9196a892263338654f23b2887e02244451f188ca2cdef6b1369947da8",
           "evMin": 1.2,
           "pickCount": 1,
-          "revealed": false,
-          "picks": null
+          "revealed": true,
+          "picks": [
+            {
+              "date": "2026.12.12",
+              "place": "中山",
+              "race": "4",
+              "raceName": "未勝利*",
+              "cls": "未勝利",
+              "dist": "芝2000",
+              "postTime": "11:25",
+              "number": 6,
+              "name": "ジオロジー",
+              "winProb": 0.1805,
+              "ev": 1.376,
+              "oddsAtPredict": 9.3,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            }
+          ],
+          "revealedAt": "2026-12-12 17:44:22 JST"
         }
       ],
-      "result": null
+      "result": {
+        "all": {
+          "bets": 1,
+          "hits": 0,
+          "hitRate": 0,
+          "top3": 1,
+          "top3Rate": 1,
+          "stake": 100,
+          "ret": 0,
+          "roi": 0
+        },
+        "adv": null,
+        "myAll": {
+          "bets": 1,
+          "hits": 0,
+          "hitRate": 0,
+          "top3": 1,
+          "top3Rate": 1,
+          "stake": 100,
+          "ret": 0,
+          "roi": 0
+        },
+        "myAdv": null,
+        "skipped": 0,
+        "added": 0,
+        "unknown": 0
+      },
+      "official": {
+        "picks": [
+          {
+            "date": "2026.12.12",
+            "place": "中山",
+            "race": "4",
+            "raceName": "未勝利*",
+            "cls": "未勝利",
+            "dist": "芝2000",
+            "postTime": "11:25",
+            "number": 6,
+            "name": "ジオロジー",
+            "winProb": 0.1805,
+            "ev": 2.223,
+            "oddsAtPredict": 16.6,
+            "aiRank": 1,
+            "mark": "★推奨 [AI1位 EV1.2超]",
+            "fromVersion": 5,
+            "finish": 3,
+            "payout": 0
+          }
+        ],
+        "unknownPostTime": 0
+      }
     }
   ],
   "summary": {
     "all": {
-      "days": 23,
-      "bets": 66,
+      "days": 24,
+      "bets": 67,
       "hits": 11,
-      "top3": 28,
-      "stake": 6600,
+      "top3": 29,
+      "stake": 6700,
       "ret": 5450,
-      "hitRate": 0.16666666666666666,
-      "top3Rate": 0.42424242424242425,
-      "roi": 0.8257575757575758
+      "hitRate": 0.16417910447761194,
+      "top3Rate": 0.43283582089552236,
+      "roi": 0.8134328358208955
     },
     "adv": {
       "days": 21,
@@ -9547,15 +9721,15 @@
       "roi": 1.0289473684210526
     },
     "myAll": {
-      "days": 23,
-      "bets": 63,
+      "days": 24,
+      "bets": 64,
       "hits": 11,
-      "top3": 28,
-      "stake": 6300,
+      "top3": 29,
+      "stake": 6400,
       "ret": 5450,
-      "hitRate": 0.1746031746031746,
-      "top3Rate": 0.4444444444444444,
-      "roi": 0.8650793650793651
+      "hitRate": 0.171875,
+      "top3Rate": 0.453125,
+      "roi": 0.8515625
     },
     "myAdv": {
       "days": 21,
@@ -9573,7 +9747,7 @@
     "evMin": 1.2,
     "aiRank": 1,
     "stakePerBet": 100,
-    "updatedAt": "2026-12-06 16:44:59 JST"
+    "updatedAt": "2026-12-12 17:44:22 JST"
   },
   "worldlog": [
     {
@@ -9990,6 +10164,38 @@
       "postRace": false,
       "datHash": "f4d55bc76532b49e2bcf1b3e470b9b8c4f7734f232f791839039fbce1e7a46c3",
       "datFile": "data/worlds/2026-12-06_f4d55bc7.dat"
+    },
+    {
+      "date": "2026-12-12",
+      "place": "中京",
+      "race": 11,
+      "raceName": "中日新聞Ｈ",
+      "grade": "G3",
+      "dist": 2000,
+      "top3": [
+        {
+          "number": 12,
+          "name": "ライヒスアドラー",
+          "waku": 6
+        },
+        {
+          "number": 10,
+          "name": "キングズパレス",
+          "waku": 5
+        },
+        {
+          "number": 1,
+          "name": "レディーヴァリュー",
+          "waku": 1
+        }
+      ],
+      "worlds": [],
+      "worldCount": 1000,
+      "payout3t": 1038420,
+      "createdAt": "2026-12-11T09:32:07.937Z",
+      "postRace": false,
+      "datHash": "609d9522d513a594d4e5c4adfe24707d02495428f95043fd09478c32cc960e65",
+      "datFile": "data/worlds/2026-12-12_609d9522.dat"
     }
   ],
   "excluded": [
