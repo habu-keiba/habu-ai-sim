@@ -9488,6 +9488,16 @@
           "pickCount": 1,
           "revealed": false,
           "picks": null
+        },
+        {
+          "v": 4,
+          "committedAt": "2026-12-12 10:36:27 JST",
+          "committedMin": 636,
+          "hash": "12f0bbae3fdc56bef21b9a301fd76fa77cb80d1ec02e1a25ce53fa44b9d4c035",
+          "evMin": 1.2,
+          "pickCount": 1,
+          "revealed": false,
+          "picks": null
         }
       ],
       "result": null
