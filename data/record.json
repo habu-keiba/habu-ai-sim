@@ -9706,8 +9706,26 @@
           "hash": "47b630ddc7dee68e14562cdc49d081a9426ee3ec71ca839c133789fd7519bd0c",
           "evMin": 1.2,
           "pickCount": 1,
-          "revealed": false,
-          "picks": null
+          "revealed": true,
+          "picks": [
+            {
+              "date": "2026.12.13",
+              "place": "中山",
+              "race": "5",
+              "raceName": "新馬",
+              "cls": "新馬",
+              "dist": "芝1600",
+              "postTime": "12:10",
+              "number": 7,
+              "name": "ミラベルプラム",
+              "winProb": 0.1637,
+              "ev": 1.275,
+              "oddsAtPredict": 10.5,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            }
+          ],
+          "revealedAt": "2026-12-13 17:43:49 JST"
         },
         {
           "v": 2,
@@ -9716,8 +9734,9 @@
           "hash": "ed1d49db763a0318eb795f6aafdf07c00b0b452b2c7236e3cbb6aa289e880be7",
           "evMin": 1.2,
           "pickCount": 0,
-          "revealed": false,
-          "picks": null
+          "revealed": true,
+          "picks": [],
+          "revealedAt": "2026-12-13 17:43:49 JST"
         },
         {
           "v": 3,
@@ -9726,8 +9745,26 @@
           "hash": "61a8921850e3a9995214e1766a89267bafca4bbbe12a5fd19864223c1488dd17",
           "evMin": 1.2,
           "pickCount": 1,
-          "revealed": false,
-          "picks": null
+          "revealed": true,
+          "picks": [
+            {
+              "date": "2026.12.13",
+              "place": "中山",
+              "race": "5",
+              "raceName": "新馬",
+              "cls": "新馬",
+              "dist": "芝1600",
+              "postTime": "12:10",
+              "number": 7,
+              "name": "ミラベルプラム",
+              "winProb": 0.1637,
+              "ev": 1.288,
+              "oddsAtPredict": 10.6,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            }
+          ],
+          "revealedAt": "2026-12-13 17:43:49 JST"
         },
         {
           "v": 4,
@@ -9736,8 +9773,42 @@
           "hash": "029a97cde87a5bc75574fb32c53303e96359c023e157f6b0547818f465e7d67d",
           "evMin": 1.2,
           "pickCount": 2,
-          "revealed": false,
-          "picks": null
+          "revealed": true,
+          "picks": [
+            {
+              "date": "2026.12.13",
+              "place": "中京",
+              "race": "8",
+              "raceName": "１勝ｸﾗｽ",
+              "cls": "1勝",
+              "dist": "芝2200",
+              "postTime": "13:30",
+              "number": 14,
+              "name": "オーサムユニバンス",
+              "winProb": 0.14550000000000002,
+              "ev": 1.252,
+              "oddsAtPredict": 11.6,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            },
+            {
+              "date": "2026.12.13",
+              "place": "中山",
+              "race": "5",
+              "raceName": "新馬",
+              "cls": "新馬",
+              "dist": "芝1600",
+              "postTime": "12:10",
+              "number": 7,
+              "name": "ミラベルプラム",
+              "winProb": 0.1637,
+              "ev": 1.433,
+              "oddsAtPredict": 11.8,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            }
+          ],
+          "revealedAt": "2026-12-13 17:43:49 JST"
         },
         {
           "v": 5,
@@ -9746,8 +9817,42 @@
           "hash": "8df60fb4eb3488d19a1e3f39311d49e30cd04c6f68d1713c3d500c14bd9ba468",
           "evMin": 1.2,
           "pickCount": 2,
-          "revealed": false,
-          "picks": null
+          "revealed": true,
+          "picks": [
+            {
+              "date": "2026.12.13",
+              "place": "中京",
+              "race": "8",
+              "raceName": "１勝ｸﾗｽ",
+              "cls": "1勝",
+              "dist": "芝2200",
+              "postTime": "13:30",
+              "number": 14,
+              "name": "オーサムユニバンス",
+              "winProb": 0.14550000000000002,
+              "ev": 1.263,
+              "oddsAtPredict": 11.7,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            },
+            {
+              "date": "2026.12.13",
+              "place": "中山",
+              "race": "5",
+              "raceName": "新馬",
+              "cls": "新馬",
+              "dist": "芝1600",
+              "postTime": "12:10",
+              "number": 7,
+              "name": "ミラベルプラム",
+              "winProb": 0.1637,
+              "ev": 1.336,
+              "oddsAtPredict": 11,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            }
+          ],
+          "revealedAt": "2026-12-13 17:43:49 JST"
         },
         {
           "v": 6,
@@ -9756,8 +9861,26 @@
           "hash": "8bedff1e1ecf2082e81e0803e4be8737cb1357e4eba19f8da72fcb6fada74bc5",
           "evMin": 1.2,
           "pickCount": 1,
-          "revealed": false,
-          "picks": null
+          "revealed": true,
+          "picks": [
+            {
+              "date": "2026.12.13",
+              "place": "中山",
+              "race": "5",
+              "raceName": "新馬",
+              "cls": "新馬",
+              "dist": "芝1600",
+              "postTime": "12:10",
+              "number": 7,
+              "name": "ミラベルプラム",
+              "winProb": 0.175,
+              "ev": 1.441,
+              "oddsAtPredict": 11.1,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            }
+          ],
+          "revealedAt": "2026-12-13 17:43:49 JST"
         },
         {
           "v": 7,
@@ -9766,8 +9889,26 @@
           "hash": "c3a223eafffd00d236617fdb12810db8216551f60254bb6ec633d0485d1e68b6",
           "evMin": 1.2,
           "pickCount": 1,
-          "revealed": false,
-          "picks": null
+          "revealed": true,
+          "picks": [
+            {
+              "date": "2026.12.13",
+              "place": "中京",
+              "race": "11",
+              "raceName": "知立Ｓ･3勝",
+              "cls": "3勝",
+              "dist": "芝1200",
+              "postTime": "15:10",
+              "number": 5,
+              "name": "カウンターセブン",
+              "winProb": 0.2263,
+              "ev": 1.225,
+              "oddsAtPredict": 6.6,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            }
+          ],
+          "revealedAt": "2026-12-13 17:43:49 JST"
         },
         {
           "v": 8,
@@ -9776,8 +9917,26 @@
           "hash": "c70ee4c29313a9bf5339db016322265eb9017e879ee620e0bd70212c3e634fd4",
           "evMin": 1.2,
           "pickCount": 1,
-          "revealed": false,
-          "picks": null
+          "revealed": true,
+          "picks": [
+            {
+              "date": "2026.12.13",
+              "place": "中京",
+              "race": "11",
+              "raceName": "知立Ｓ･3勝",
+              "cls": "3勝",
+              "dist": "芝1200",
+              "postTime": "15:10",
+              "number": 5,
+              "name": "カウンターセブン",
+              "winProb": 0.2263,
+              "ev": 1.243,
+              "oddsAtPredict": 6.7,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            }
+          ],
+          "revealedAt": "2026-12-13 17:43:49 JST"
         },
         {
           "v": 9,
@@ -9786,64 +9945,169 @@
           "hash": "e74c87a5bcb5f435ed32f09e41be61e801a2db1e65f0b7283bf76a06fdd55dba",
           "evMin": 1.2,
           "pickCount": 1,
-          "revealed": false,
-          "picks": null
+          "revealed": true,
+          "picks": [
+            {
+              "date": "2026.12.13",
+              "place": "中京",
+              "race": "11",
+              "raceName": "知立Ｓ･3勝",
+              "cls": "3勝",
+              "dist": "芝1200",
+              "postTime": "15:10",
+              "number": 5,
+              "name": "カウンターセブン",
+              "winProb": 0.2263,
+              "ev": 1.354,
+              "oddsAtPredict": 7.3,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            }
+          ],
+          "revealedAt": "2026-12-13 17:43:49 JST"
         }
       ],
-      "result": null
+      "result": {
+        "all": {
+          "bets": 2,
+          "hits": 0,
+          "hitRate": 0,
+          "top3": 0,
+          "top3Rate": 0,
+          "stake": 200,
+          "ret": 0,
+          "roi": 0
+        },
+        "adv": {
+          "bets": 1,
+          "hits": 0,
+          "hitRate": 0,
+          "top3": 0,
+          "top3Rate": 0,
+          "stake": 100,
+          "ret": 0,
+          "roi": 0
+        },
+        "myAll": {
+          "bets": 2,
+          "hits": 0,
+          "hitRate": 0,
+          "top3": 0,
+          "top3Rate": 0,
+          "stake": 200,
+          "ret": 0,
+          "roi": 0
+        },
+        "myAdv": {
+          "bets": 1,
+          "hits": 0,
+          "hitRate": 0,
+          "top3": 0,
+          "top3Rate": 0,
+          "stake": 100,
+          "ret": 0,
+          "roi": 0
+        },
+        "skipped": 0,
+        "added": 0,
+        "unknown": 0
+      },
+      "official": {
+        "picks": [
+          {
+            "date": "2026.12.13",
+            "place": "中山",
+            "race": "5",
+            "raceName": "新馬",
+            "cls": "新馬",
+            "dist": "芝1600",
+            "postTime": "12:10",
+            "number": 7,
+            "name": "ミラベルプラム",
+            "winProb": 0.175,
+            "ev": 1.441,
+            "oddsAtPredict": 11.1,
+            "aiRank": 1,
+            "mark": "★推奨 [AI1位 EV1.2超]",
+            "fromVersion": 6,
+            "finish": 4,
+            "payout": 0
+          },
+          {
+            "date": "2026.12.13",
+            "place": "中京",
+            "race": "11",
+            "raceName": "知立Ｓ･3勝",
+            "cls": "3勝",
+            "dist": "芝1200",
+            "postTime": "15:10",
+            "number": 5,
+            "name": "カウンターセブン",
+            "winProb": 0.2263,
+            "ev": 1.243,
+            "oddsAtPredict": 6.7,
+            "aiRank": 1,
+            "mark": "★推奨 [AI1位 EV1.2超]",
+            "fromVersion": 8,
+            "finish": 9,
+            "payout": 0
+          }
+        ],
+        "unknownPostTime": 0
+      }
     }
   ],
   "summary": {
     "all": {
-      "days": 24,
-      "bets": 67,
+      "days": 25,
+      "bets": 69,
       "hits": 11,
       "top3": 29,
-      "stake": 6700,
+      "stake": 6900,
       "ret": 5450,
-      "hitRate": 0.16417910447761194,
-      "top3Rate": 0.43283582089552236,
-      "roi": 0.8134328358208955
+      "hitRate": 0.15942028985507245,
+      "top3Rate": 0.42028985507246375,
+      "roi": 0.7898550724637681
     },
     "adv": {
-      "days": 21,
-      "bets": 38,
+      "days": 22,
+      "bets": 39,
       "hits": 8,
       "top3": 18,
-      "stake": 3800,
+      "stake": 3900,
       "ret": 3910,
-      "hitRate": 0.21052631578947367,
-      "top3Rate": 0.47368421052631576,
-      "roi": 1.0289473684210526
+      "hitRate": 0.20512820512820512,
+      "top3Rate": 0.46153846153846156,
+      "roi": 1.0025641025641026
     },
     "myAll": {
-      "days": 24,
-      "bets": 64,
+      "days": 25,
+      "bets": 66,
       "hits": 11,
       "top3": 29,
-      "stake": 6400,
+      "stake": 6600,
       "ret": 5450,
-      "hitRate": 0.171875,
-      "top3Rate": 0.453125,
-      "roi": 0.8515625
+      "hitRate": 0.16666666666666666,
+      "top3Rate": 0.4393939393939394,
+      "roi": 0.8257575757575758
     },
     "myAdv": {
-      "days": 21,
-      "bets": 38,
+      "days": 22,
+      "bets": 39,
       "hits": 8,
       "top3": 18,
-      "stake": 3800,
+      "stake": 3900,
       "ret": 3910,
-      "hitRate": 0.21052631578947367,
-      "top3Rate": 0.47368421052631576,
-      "roi": 1.0289473684210526
+      "hitRate": 0.20512820512820512,
+      "top3Rate": 0.46153846153846156,
+      "roi": 1.0025641025641026
     },
     "skipped": 4,
     "added": 1,
     "evMin": 1.2,
     "aiRank": 1,
     "stakePerBet": 100,
-    "updatedAt": "2026-12-12 17:44:22 JST"
+    "updatedAt": "2026-12-13 17:43:49 JST"
   },
   "worldlog": [
     {
@@ -10292,6 +10556,73 @@
       "postRace": false,
       "datHash": "609d9522d513a594d4e5c4adfe24707d02495428f95043fd09478c32cc960e65",
       "datFile": "data/worlds/2026-12-12_609d9522.dat"
+    },
+    {
+      "date": "2026-12-13",
+      "place": "阪神",
+      "race": 11,
+      "raceName": "阪神ジュ",
+      "grade": "G1",
+      "dist": 1600,
+      "top3": [
+        {
+          "number": 1,
+          "name": "ジーティーマイカ",
+          "waku": 1
+        },
+        {
+          "number": 5,
+          "name": "シルバーウィル",
+          "waku": 3
+        },
+        {
+          "number": 9,
+          "name": "プルヴィナル",
+          "waku": 5
+        }
+      ],
+      "worlds": [
+        239,
+        707
+      ],
+      "worldCount": 1000,
+      "payout3t": 12890,
+      "createdAt": "2026-12-11T09:32:07.937Z",
+      "postRace": false,
+      "datHash": "609d9522d513a594d4e5c4adfe24707d02495428f95043fd09478c32cc960e65",
+      "datFile": "data/worlds/2026-12-13_609d9522.dat"
+    },
+    {
+      "date": "2026-12-13",
+      "place": "中山",
+      "race": 11,
+      "raceName": "カペラＳ",
+      "grade": "G3",
+      "dist": 1200,
+      "top3": [
+        {
+          "number": 10,
+          "name": "エコロレーヴ",
+          "waku": 5
+        },
+        {
+          "number": 9,
+          "name": "マーゴットゲイン",
+          "waku": 5
+        },
+        {
+          "number": 16,
+          "name": "ドンアミティエ",
+          "waku": 8
+        }
+      ],
+      "worlds": [],
+      "worldCount": 1000,
+      "payout3t": 39270,
+      "createdAt": "2026-12-11T09:32:07.937Z",
+      "postRace": false,
+      "datHash": "609d9522d513a594d4e5c4adfe24707d02495428f95043fd09478c32cc960e65",
+      "datFile": "data/worlds/2026-12-13_609d9522.dat"
     }
   ],
   "excluded": [
