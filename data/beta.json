@@ -831,13 +831,18 @@
      "no": 1,
      "recordedAt": "2026-12-20 10:15:27 JST",
      "hash": "59c78d99eb712650e76463a5e6bf833b7fc08900cd8893c08205992786dde5f8"
+    },
+    {
+     "no": 2,
+     "recordedAt": "2026-12-20 10:55:47 JST",
+     "hash": "25a75548917f014dbbb993d5df3ed6c379dd888a702eb5cfe1f145ee3c2ba5df"
     }
    ],
    "result": {
     "bets": 0,
     "ret": 0,
     "void": 0,
-    "wait": 1
+    "wait": 2
    }
   }
  ],
@@ -848,5 +853,5 @@
   "ret": 11290.0,
   "roi": 0.8684615384615385
  },
- "updatedAt": "2026-12-20 10:15:27 JST"
+ "updatedAt": "2026-12-20 10:55:47 JST"
 }
