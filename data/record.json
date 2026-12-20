@@ -11284,8 +11284,58 @@
           "hash": "c899215f3e992c5395845e3b1396f8a9a1e4e8bc339c746146c3e0cd88b8c580",
           "evMin": 1.2,
           "pickCount": 3,
-          "revealed": false,
-          "picks": null
+          "revealed": true,
+          "picks": [
+            {
+              "date": "2026.12.20",
+              "place": "阪神",
+              "race": "12",
+              "raceName": "六甲アイ･3勝",
+              "cls": "3勝",
+              "dist": "芝1400",
+              "postTime": "16:25",
+              "number": 11,
+              "name": "レッドキングリー",
+              "winProb": 0.2827,
+              "ev": 1.785,
+              "oddsAtPredict": 7.7,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            },
+            {
+              "date": "2026.12.20",
+              "place": "中京",
+              "race": "4",
+              "raceName": "未勝利*",
+              "cls": "未勝利",
+              "dist": "芝1400",
+              "postTime": "11:10",
+              "number": 4,
+              "name": "マリアネーラ",
+              "winProb": 0.2354,
+              "ev": 1.447,
+              "oddsAtPredict": 7.5,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            },
+            {
+              "date": "2026.12.20",
+              "place": "中京",
+              "race": "10",
+              "raceName": "名古屋日･2勝",
+              "cls": "2勝",
+              "dist": "芝2000",
+              "postTime": "14:35",
+              "number": 3,
+              "name": "ミッキージャンプ",
+              "winProb": 0.3594,
+              "ev": 1.43,
+              "oddsAtPredict": 4.9,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            }
+          ],
+          "revealedAt": "2026-12-20 17:44:29 JST"
         },
         {
           "v": 2,
@@ -11294,8 +11344,58 @@
           "hash": "8859e028791b77d8db6fbf2dc1beb7dbb92bcd8b209b4fc8518b701870b8bc77",
           "evMin": 1.2,
           "pickCount": 3,
-          "revealed": false,
-          "picks": null
+          "revealed": true,
+          "picks": [
+            {
+              "date": "2026.12.20",
+              "place": "阪神",
+              "race": "12",
+              "raceName": "六甲アイ･3勝",
+              "cls": "3勝",
+              "dist": "芝1400",
+              "postTime": "16:25",
+              "number": 11,
+              "name": "レッドキングリー",
+              "winProb": 0.2827,
+              "ev": 1.785,
+              "oddsAtPredict": 7.7,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            },
+            {
+              "date": "2026.12.20",
+              "place": "中京",
+              "race": "4",
+              "raceName": "未勝利*",
+              "cls": "未勝利",
+              "dist": "芝1400",
+              "postTime": "11:10",
+              "number": 4,
+              "name": "マリアネーラ",
+              "winProb": 0.2354,
+              "ev": 1.544,
+              "oddsAtPredict": 8,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            },
+            {
+              "date": "2026.12.20",
+              "place": "中京",
+              "race": "10",
+              "raceName": "名古屋日･2勝",
+              "cls": "2勝",
+              "dist": "芝2000",
+              "postTime": "14:35",
+              "number": 3,
+              "name": "ミッキージャンプ",
+              "winProb": 0.3594,
+              "ev": 1.503,
+              "oddsAtPredict": 5.1,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            }
+          ],
+          "revealedAt": "2026-12-20 17:44:29 JST"
         },
         {
           "v": 3,
@@ -11304,8 +11404,90 @@
           "hash": "4d776d78ec53169a8b2272f25195cb016673e87800e27c3f1d891dbadb515c72",
           "evMin": 1.2,
           "pickCount": 5,
-          "revealed": false,
-          "picks": null
+          "revealed": true,
+          "picks": [
+            {
+              "date": "2026.12.20",
+              "place": "阪神",
+              "race": "7",
+              "raceName": "１勝ｸﾗｽ",
+              "cls": "1勝",
+              "dist": "芝2200",
+              "postTime": "13:20",
+              "number": 13,
+              "name": "ブラックシャリマー",
+              "winProb": 0.16269999999999998,
+              "ev": 1.201,
+              "oddsAtPredict": 9,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            },
+            {
+              "date": "2026.12.20",
+              "place": "阪神",
+              "race": "12",
+              "raceName": "六甲アイ･3勝",
+              "cls": "3勝",
+              "dist": "芝1400",
+              "postTime": "16:25",
+              "number": 11,
+              "name": "レッドキングリー",
+              "winProb": 0.2827,
+              "ev": 1.947,
+              "oddsAtPredict": 8.4,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            },
+            {
+              "date": "2026.12.20",
+              "place": "中京",
+              "race": "4",
+              "raceName": "未勝利*",
+              "cls": "未勝利",
+              "dist": "芝1400",
+              "postTime": "11:10",
+              "number": 4,
+              "name": "マリアネーラ",
+              "winProb": 0.2354,
+              "ev": 1.447,
+              "oddsAtPredict": 7.5,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            },
+            {
+              "date": "2026.12.20",
+              "place": "中京",
+              "race": "10",
+              "raceName": "名古屋日･2勝",
+              "cls": "2勝",
+              "dist": "芝2000",
+              "postTime": "14:35",
+              "number": 3,
+              "name": "ミッキージャンプ",
+              "winProb": 0.3594,
+              "ev": 1.43,
+              "oddsAtPredict": 4.9,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            },
+            {
+              "date": "2026.12.20",
+              "place": "中山",
+              "race": "7",
+              "raceName": "未勝利*",
+              "cls": "未勝利",
+              "dist": "芝1600",
+              "postTime": "13:10",
+              "number": 11,
+              "name": "アンベールフォート",
+              "winProb": 0.22190000000000001,
+              "ev": 1.219,
+              "oddsAtPredict": 6.7,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            }
+          ],
+          "revealedAt": "2026-12-20 17:44:29 JST"
         },
         {
           "v": 4,
@@ -11314,8 +11496,74 @@
           "hash": "ac3a87b1965bfd549581501319020211ddc1e7a30e68c7c9ca97a5d758f60ae0",
           "evMin": 1.2,
           "pickCount": 4,
-          "revealed": false,
-          "picks": null
+          "revealed": true,
+          "picks": [
+            {
+              "date": "2026.12.20",
+              "place": "阪神",
+              "race": "12",
+              "raceName": "六甲アイ･3勝",
+              "cls": "3勝",
+              "dist": "芝1400",
+              "postTime": "16:25",
+              "number": 11,
+              "name": "レッドキングリー",
+              "winProb": 0.2827,
+              "ev": 2.017,
+              "oddsAtPredict": 8.7,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            },
+            {
+              "date": "2026.12.20",
+              "place": "中京",
+              "race": "4",
+              "raceName": "未勝利*",
+              "cls": "未勝利",
+              "dist": "芝1400",
+              "postTime": "11:10",
+              "number": 4,
+              "name": "マリアネーラ",
+              "winProb": 0.244,
+              "ev": 1.44,
+              "oddsAtPredict": 7.2,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            },
+            {
+              "date": "2026.12.20",
+              "place": "中京",
+              "race": "10",
+              "raceName": "名古屋日･2勝",
+              "cls": "2勝",
+              "dist": "芝2000",
+              "postTime": "14:35",
+              "number": 3,
+              "name": "ミッキージャンプ",
+              "winProb": 0.3594,
+              "ev": 1.372,
+              "oddsAtPredict": 4.7,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            },
+            {
+              "date": "2026.12.20",
+              "place": "中山",
+              "race": "7",
+              "raceName": "未勝利*",
+              "cls": "未勝利",
+              "dist": "芝1600",
+              "postTime": "13:10",
+              "number": 11,
+              "name": "アンベールフォート",
+              "winProb": 0.22190000000000001,
+              "ev": 1.255,
+              "oddsAtPredict": 6.9,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            }
+          ],
+          "revealedAt": "2026-12-20 17:44:29 JST"
         },
         {
           "v": 5,
@@ -11324,8 +11572,74 @@
           "hash": "6956784194affb052626d8b1990d99f2c9b64c3a0f3715e390b2a5e95aa902b7",
           "evMin": 1.2,
           "pickCount": 4,
-          "revealed": false,
-          "picks": null
+          "revealed": true,
+          "picks": [
+            {
+              "date": "2026.12.20",
+              "place": "阪神",
+              "race": "12",
+              "raceName": "六甲アイ･3勝",
+              "cls": "3勝",
+              "dist": "芝1400",
+              "postTime": "16:25",
+              "number": 11,
+              "name": "レッドキングリー",
+              "winProb": 0.2827,
+              "ev": 1.878,
+              "oddsAtPredict": 8.1,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            },
+            {
+              "date": "2026.12.20",
+              "place": "中京",
+              "race": "4",
+              "raceName": "未勝利*",
+              "cls": "未勝利",
+              "dist": "芝1400",
+              "postTime": "11:10",
+              "number": 4,
+              "name": "マリアネーラ",
+              "winProb": 0.244,
+              "ev": 1.42,
+              "oddsAtPredict": 7.1,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            },
+            {
+              "date": "2026.12.20",
+              "place": "中京",
+              "race": "10",
+              "raceName": "名古屋日･2勝",
+              "cls": "2勝",
+              "dist": "芝2000",
+              "postTime": "14:35",
+              "number": 3,
+              "name": "ミッキージャンプ",
+              "winProb": 0.3594,
+              "ev": 1.342,
+              "oddsAtPredict": 4.6,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            },
+            {
+              "date": "2026.12.20",
+              "place": "中山",
+              "race": "7",
+              "raceName": "未勝利*",
+              "cls": "未勝利",
+              "dist": "芝1600",
+              "postTime": "13:10",
+              "number": 11,
+              "name": "アンベールフォート",
+              "winProb": 0.22190000000000001,
+              "ev": 1.292,
+              "oddsAtPredict": 7.1,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            }
+          ],
+          "revealedAt": "2026-12-20 17:44:29 JST"
         },
         {
           "v": 6,
@@ -11334,8 +11648,58 @@
           "hash": "9cda0f07419cb43fc5761457e1baa1235e70bf7e052cd99c05622d4f56e4ed95",
           "evMin": 1.2,
           "pickCount": 3,
-          "revealed": false,
-          "picks": null
+          "revealed": true,
+          "picks": [
+            {
+              "date": "2026.12.20",
+              "place": "阪神",
+              "race": "12",
+              "raceName": "六甲アイ･3勝",
+              "cls": "3勝",
+              "dist": "芝1400",
+              "postTime": "16:25",
+              "number": 11,
+              "name": "レッドキングリー",
+              "winProb": 0.2827,
+              "ev": 1.507,
+              "oddsAtPredict": 6.5,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            },
+            {
+              "date": "2026.12.20",
+              "place": "中京",
+              "race": "10",
+              "raceName": "名古屋日･2勝",
+              "cls": "2勝",
+              "dist": "芝2000",
+              "postTime": "14:35",
+              "number": 3,
+              "name": "ミッキージャンプ",
+              "winProb": 0.3594,
+              "ev": 1.313,
+              "oddsAtPredict": 4.5,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            },
+            {
+              "date": "2026.12.20",
+              "place": "中山",
+              "race": "7",
+              "raceName": "未勝利*",
+              "cls": "未勝利",
+              "dist": "芝1600",
+              "postTime": "13:10",
+              "number": 11,
+              "name": "アンベールフォート",
+              "winProb": 0.22190000000000001,
+              "ev": 1.31,
+              "oddsAtPredict": 7.2,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            }
+          ],
+          "revealedAt": "2026-12-20 17:44:29 JST"
         },
         {
           "v": 7,
@@ -11344,8 +11708,42 @@
           "hash": "561b0642b9f82fdaf19a835ed3eb538f6f724d83a46250debc3854ffd86df68c",
           "evMin": 1.2,
           "pickCount": 2,
-          "revealed": false,
-          "picks": null
+          "revealed": true,
+          "picks": [
+            {
+              "date": "2026.12.20",
+              "place": "阪神",
+              "race": "12",
+              "raceName": "六甲アイ･3勝",
+              "cls": "3勝",
+              "dist": "芝1400",
+              "postTime": "16:25",
+              "number": 11,
+              "name": "レッドキングリー",
+              "winProb": 0.2827,
+              "ev": 1.576,
+              "oddsAtPredict": 6.8,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            },
+            {
+              "date": "2026.12.20",
+              "place": "中京",
+              "race": "10",
+              "raceName": "名古屋日･2勝",
+              "cls": "2勝",
+              "dist": "芝2000",
+              "postTime": "14:35",
+              "number": 3,
+              "name": "ミッキージャンプ",
+              "winProb": 0.3594,
+              "ev": 1.313,
+              "oddsAtPredict": 4.5,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            }
+          ],
+          "revealedAt": "2026-12-20 17:44:29 JST"
         },
         {
           "v": 8,
@@ -11354,8 +11752,42 @@
           "hash": "0fbb496f69f384c7eac3231a4d1d1833cb6d0732327d12fde6e905a03ae34f9d",
           "evMin": 1.2,
           "pickCount": 2,
-          "revealed": false,
-          "picks": null
+          "revealed": true,
+          "picks": [
+            {
+              "date": "2026.12.20",
+              "place": "阪神",
+              "race": "12",
+              "raceName": "六甲アイ･3勝",
+              "cls": "3勝",
+              "dist": "芝1400",
+              "postTime": "16:25",
+              "number": 11,
+              "name": "レッドキングリー",
+              "winProb": 0.2827,
+              "ev": 1.553,
+              "oddsAtPredict": 6.7,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            },
+            {
+              "date": "2026.12.20",
+              "place": "中京",
+              "race": "10",
+              "raceName": "名古屋日･2勝",
+              "cls": "2勝",
+              "dist": "芝2000",
+              "postTime": "14:35",
+              "number": 3,
+              "name": "ミッキージャンプ",
+              "winProb": 0.3594,
+              "ev": 1.401,
+              "oddsAtPredict": 4.8,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            }
+          ],
+          "revealedAt": "2026-12-20 17:44:29 JST"
         },
         {
           "v": 9,
@@ -11364,8 +11796,42 @@
           "hash": "832d07d360fde02ca14f85a375298d2876ae4a1cd74424d8a54552d5d0433b9e",
           "evMin": 1.2,
           "pickCount": 2,
-          "revealed": false,
-          "picks": null
+          "revealed": true,
+          "picks": [
+            {
+              "date": "2026.12.20",
+              "place": "阪神",
+              "race": "12",
+              "raceName": "六甲アイ･3勝",
+              "cls": "3勝",
+              "dist": "芝1400",
+              "postTime": "16:25",
+              "number": 11,
+              "name": "レッドキングリー",
+              "winProb": 0.2827,
+              "ev": 1.6,
+              "oddsAtPredict": 6.9,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            },
+            {
+              "date": "2026.12.20",
+              "place": "中京",
+              "race": "10",
+              "raceName": "名古屋日･2勝",
+              "cls": "2勝",
+              "dist": "芝2000",
+              "postTime": "14:35",
+              "number": 3,
+              "name": "ミッキージャンプ",
+              "winProb": 0.3594,
+              "ev": 1.401,
+              "oddsAtPredict": 4.8,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            }
+          ],
+          "revealedAt": "2026-12-20 17:44:29 JST"
         },
         {
           "v": 10,
@@ -11374,8 +11840,26 @@
           "hash": "2212009208e7117b8ded57d860486e65167d571ae738b2c496a880d8416717c9",
           "evMin": 1.2,
           "pickCount": 1,
-          "revealed": false,
-          "picks": null
+          "revealed": true,
+          "picks": [
+            {
+              "date": "2026.12.20",
+              "place": "阪神",
+              "race": "12",
+              "raceName": "六甲アイ･3勝",
+              "cls": "3勝",
+              "dist": "芝1400",
+              "postTime": "16:25",
+              "number": 11,
+              "name": "レッドキングリー",
+              "winProb": 0.2827,
+              "ev": 1.484,
+              "oddsAtPredict": 6.4,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            }
+          ],
+          "revealedAt": "2026-12-20 17:44:29 JST"
         },
         {
           "v": 11,
@@ -11384,8 +11868,26 @@
           "hash": "261a82e87d55596045f213e1bd1e7082b934f8647bd988ac348c8ba563e122f3",
           "evMin": 1.2,
           "pickCount": 1,
-          "revealed": false,
-          "picks": null
+          "revealed": true,
+          "picks": [
+            {
+              "date": "2026.12.20",
+              "place": "阪神",
+              "race": "12",
+              "raceName": "六甲アイ･3勝",
+              "cls": "3勝",
+              "dist": "芝1400",
+              "postTime": "16:25",
+              "number": 11,
+              "name": "レッドキングリー",
+              "winProb": 0.2827,
+              "ev": 1.46,
+              "oddsAtPredict": 6.3,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            }
+          ],
+          "revealedAt": "2026-12-20 17:44:29 JST"
         },
         {
           "v": 12,
@@ -11394,8 +11896,26 @@
           "hash": "65ad658f1495e5df98192532bf6a9d3aeea79f9fb896b27001a9161af939f0ec",
           "evMin": 1.2,
           "pickCount": 1,
-          "revealed": false,
-          "picks": null
+          "revealed": true,
+          "picks": [
+            {
+              "date": "2026.12.20",
+              "place": "阪神",
+              "race": "12",
+              "raceName": "六甲アイ･3勝",
+              "cls": "3勝",
+              "dist": "芝1400",
+              "postTime": "16:25",
+              "number": 11,
+              "name": "レッドキングリー",
+              "winProb": 0.2827,
+              "ev": 1.437,
+              "oddsAtPredict": 6.2,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            }
+          ],
+          "revealedAt": "2026-12-20 17:44:29 JST"
         },
         {
           "v": 13,
@@ -11404,8 +11924,26 @@
           "hash": "31a8f9178cf47b709732d3685f3301681dc7bb5e77138ef4150fdf26efda63e7",
           "evMin": 1.2,
           "pickCount": 1,
-          "revealed": false,
-          "picks": null
+          "revealed": true,
+          "picks": [
+            {
+              "date": "2026.12.20",
+              "place": "阪神",
+              "race": "12",
+              "raceName": "六甲アイ･3勝",
+              "cls": "3勝",
+              "dist": "芝1400",
+              "postTime": "16:25",
+              "number": 11,
+              "name": "レッドキングリー",
+              "winProb": 0.2857,
+              "ev": 1.382,
+              "oddsAtPredict": 5.9,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            }
+          ],
+          "revealedAt": "2026-12-20 17:44:29 JST"
         },
         {
           "v": 14,
@@ -11414,8 +11952,9 @@
           "hash": "4ee3fb9167777b4973ac39c88c39b29691bdec3d25245968be855e1ef5837ba4",
           "evMin": 1.2,
           "pickCount": 0,
-          "revealed": false,
-          "picks": null
+          "revealed": true,
+          "picks": [],
+          "revealedAt": "2026-12-20 17:44:29 JST"
         },
         {
           "v": 15,
@@ -11424,24 +11963,92 @@
           "hash": "d828c9678d980cf40c3f30fc0372ad02ef14f82514c740a3017f258ab2d1d41f",
           "evMin": 1.2,
           "pickCount": 1,
-          "revealed": false,
-          "picks": null
+          "revealed": true,
+          "picks": [
+            {
+              "date": "2026.12.20",
+              "place": "阪神",
+              "race": "12",
+              "raceName": "六甲アイ･3勝",
+              "cls": "3勝",
+              "dist": "芝1400",
+              "postTime": "16:25",
+              "number": 11,
+              "name": "レッドキングリー",
+              "winProb": 0.2857,
+              "ev": 1.218,
+              "oddsAtPredict": 5.2,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            }
+          ],
+          "revealedAt": "2026-12-20 17:44:29 JST"
         }
       ],
-      "result": null
+      "result": {
+        "all": {
+          "bets": 1,
+          "hits": 1,
+          "hitRate": 1,
+          "top3": 1,
+          "top3Rate": 1,
+          "stake": 100,
+          "ret": 510,
+          "roi": 5.1
+        },
+        "adv": null,
+        "myAll": {
+          "bets": 1,
+          "hits": 1,
+          "hitRate": 1,
+          "top3": 1,
+          "top3Rate": 1,
+          "stake": 100,
+          "ret": 510,
+          "roi": 5.1
+        },
+        "myAdv": null,
+        "skipped": 0,
+        "added": 0,
+        "unknown": 0
+      },
+      "official": {
+        "picks": [
+          {
+            "date": "2026.12.20",
+            "place": "中京",
+            "race": "4",
+            "raceName": "未勝利*",
+            "cls": "未勝利",
+            "dist": "芝1400",
+            "postTime": "11:10",
+            "number": 4,
+            "name": "マリアネーラ",
+            "winProb": 0.244,
+            "ev": 1.42,
+            "oddsAtPredict": 7.1,
+            "aiRank": 1,
+            "mark": "★推奨 [AI1位 EV1.2超]",
+            "fromVersion": 5,
+            "finish": 1,
+            "payout": 510
+          }
+        ],
+        "unknownPostTime": 0
+      }
     }
   ],
   "summary": {
     "all": {
-      "days": 26,
-      "bets": 74,
-      "hits": 12,
-      "top3": 32,
-      "stake": 7400,
-      "ret": 6080,
-      "hitRate": 0.16216216216216217,
-      "top3Rate": 0.43243243243243246,
-      "roi": 0.8216216216216217
+      "days": 27,
+      "bets": 75,
+      "hits": 13,
+      "top3": 33,
+      "stake": 7500,
+      "ret": 6590,
+      "hitRate": 0.17333333333333334,
+      "top3Rate": 0.44,
+      "roi": 0.8786666666666667
     },
     "adv": {
       "days": 23,
@@ -11455,15 +12062,15 @@
       "roi": 0.9536585365853658
     },
     "myAll": {
-      "days": 26,
-      "bets": 71,
-      "hits": 12,
-      "top3": 32,
-      "stake": 7100,
-      "ret": 6080,
-      "hitRate": 0.16901408450704225,
-      "top3Rate": 0.4507042253521127,
-      "roi": 0.856338028169014
+      "days": 27,
+      "bets": 72,
+      "hits": 13,
+      "top3": 33,
+      "stake": 7200,
+      "ret": 6590,
+      "hitRate": 0.18055555555555555,
+      "top3Rate": 0.4583333333333333,
+      "roi": 0.9152777777777777
     },
     "myAdv": {
       "days": 23,
@@ -11481,7 +12088,7 @@
     "evMin": 1.2,
     "aiRank": 1,
     "stakePerBet": 100,
-    "updatedAt": "2026-12-19 17:44:30 JST"
+    "updatedAt": "2026-12-20 17:44:29 JST"
   },
   "worldlog": [
     {
@@ -12032,6 +12639,38 @@
       "postRace": false,
       "datHash": "17ffeef637934ddbd2de8fab65ea268ac5f2ccc7d4ab15f97a5b2f3c9613167a",
       "datFile": "data/worlds/2026-12-19_17ffeef6.dat"
+    },
+    {
+      "date": "2026-12-20",
+      "place": "阪神",
+      "race": 11,
+      "raceName": "フューチ",
+      "grade": "G1",
+      "dist": 1600,
+      "top3": [
+        {
+          "number": 13,
+          "name": "シェフザーデ",
+          "waku": 7
+        },
+        {
+          "number": 18,
+          "name": "ディープリメンバー",
+          "waku": 8
+        },
+        {
+          "number": 9,
+          "name": "カレンハウ",
+          "waku": 5
+        }
+      ],
+      "worlds": [],
+      "worldCount": 1000,
+      "payout3t": 293130,
+      "createdAt": "2026-12-18T10:43:35.664Z",
+      "postRace": false,
+      "datHash": "17ffeef637934ddbd2de8fab65ea268ac5f2ccc7d4ab15f97a5b2f3c9613167a",
+      "datFile": "data/worlds/2026-12-20_17ffeef6.dat"
     }
   ],
   "excluded": [
