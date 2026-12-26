@@ -12047,8 +12047,58 @@
           "hash": "ecefa57df4ae02e90fb09fbac37d4b35951af33f923acdd06eb2d292ebcd681d",
           "evMin": 1.2,
           "pickCount": 3,
-          "revealed": false,
-          "picks": null
+          "revealed": true,
+          "picks": [
+            {
+              "date": "2026.12.26",
+              "place": "阪神",
+              "race": "12",
+              "raceName": "１勝ｸﾗｽ",
+              "cls": "1勝",
+              "dist": "芝1800",
+              "postTime": "16:05",
+              "number": 14,
+              "name": "アドマイヤシュラ",
+              "winProb": 0.2913,
+              "ev": 1.529,
+              "oddsAtPredict": 6.4,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            },
+            {
+              "date": "2026.12.26",
+              "place": "中山",
+              "race": "5",
+              "raceName": "新馬",
+              "cls": "新馬",
+              "dist": "芝1600",
+              "postTime": "12:20",
+              "number": 8,
+              "name": "レイカーネ",
+              "winProb": 0.3518,
+              "ev": 1.4,
+              "oddsAtPredict": 4.9,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            },
+            {
+              "date": "2026.12.26",
+              "place": "中山",
+              "race": "9",
+              "raceName": "ベストウ･2勝",
+              "cls": "2勝",
+              "dist": "芝1200",
+              "postTime": "14:20",
+              "number": 2,
+              "name": "フェルミアーク",
+              "winProb": 0.2894,
+              "ev": 1.804,
+              "oddsAtPredict": 7.6,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            }
+          ],
+          "revealedAt": "2026-12-26 17:44:18 JST"
         },
         {
           "v": 2,
@@ -12057,8 +12107,58 @@
           "hash": "aed96ebdf1b6080eeb22214d769afcf49f002e680c3e0285b3e3aa54192bee73",
           "evMin": 1.2,
           "pickCount": 3,
-          "revealed": false,
-          "picks": null
+          "revealed": true,
+          "picks": [
+            {
+              "date": "2026.12.26",
+              "place": "阪神",
+              "race": "12",
+              "raceName": "１勝ｸﾗｽ",
+              "cls": "1勝",
+              "dist": "芝1800",
+              "postTime": "16:05",
+              "number": 14,
+              "name": "アドマイヤシュラ",
+              "winProb": 0.2913,
+              "ev": 1.529,
+              "oddsAtPredict": 6.4,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            },
+            {
+              "date": "2026.12.26",
+              "place": "中山",
+              "race": "5",
+              "raceName": "新馬",
+              "cls": "新馬",
+              "dist": "芝1600",
+              "postTime": "12:20",
+              "number": 8,
+              "name": "レイカーネ",
+              "winProb": 0.3518,
+              "ev": 1.2,
+              "oddsAtPredict": 4.2,
+              "aiRank": 1,
+              "mark": "-"
+            },
+            {
+              "date": "2026.12.26",
+              "place": "中山",
+              "race": "9",
+              "raceName": "ベストウ･2勝",
+              "cls": "2勝",
+              "dist": "芝1200",
+              "postTime": "14:20",
+              "number": 2,
+              "name": "フェルミアーク",
+              "winProb": 0.2894,
+              "ev": 1.875,
+              "oddsAtPredict": 7.9,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            }
+          ],
+          "revealedAt": "2026-12-26 17:44:18 JST"
         },
         {
           "v": 3,
@@ -12067,8 +12167,58 @@
           "hash": "f4e7ed71784c5a451edc97fa4fb0ee5619fb284ee28d43410efbcec7ca4295d0",
           "evMin": 1.2,
           "pickCount": 3,
-          "revealed": false,
-          "picks": null
+          "revealed": true,
+          "picks": [
+            {
+              "date": "2026.12.26",
+              "place": "阪神",
+              "race": "12",
+              "raceName": "１勝ｸﾗｽ",
+              "cls": "1勝",
+              "dist": "芝1800",
+              "postTime": "16:05",
+              "number": 14,
+              "name": "アドマイヤシュラ",
+              "winProb": 0.2913,
+              "ev": 1.529,
+              "oddsAtPredict": 6.4,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            },
+            {
+              "date": "2026.12.26",
+              "place": "中山",
+              "race": "5",
+              "raceName": "新馬",
+              "cls": "新馬",
+              "dist": "芝1600",
+              "postTime": "12:20",
+              "number": 8,
+              "name": "レイカーネ",
+              "winProb": 0.3518,
+              "ev": 1.2,
+              "oddsAtPredict": 4.2,
+              "aiRank": 1,
+              "mark": "-"
+            },
+            {
+              "date": "2026.12.26",
+              "place": "中山",
+              "race": "9",
+              "raceName": "ベストウ･2勝",
+              "cls": "2勝",
+              "dist": "芝1200",
+              "postTime": "14:20",
+              "number": 2,
+              "name": "フェルミアーク",
+              "winProb": 0.2894,
+              "ev": 1.78,
+              "oddsAtPredict": 7.5,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            }
+          ],
+          "revealedAt": "2026-12-26 17:44:18 JST"
         },
         {
           "v": 4,
@@ -12077,8 +12227,58 @@
           "hash": "01528c09cc3cd8c43cae9ce9c616a1a56ca378003ec763ba700c45ecd8c11116",
           "evMin": 1.2,
           "pickCount": 3,
-          "revealed": false,
-          "picks": null
+          "revealed": true,
+          "picks": [
+            {
+              "date": "2026.12.26",
+              "place": "阪神",
+              "race": "12",
+              "raceName": "１勝ｸﾗｽ",
+              "cls": "1勝",
+              "dist": "芝1800",
+              "postTime": "16:05",
+              "number": 14,
+              "name": "アドマイヤシュラ",
+              "winProb": 0.2913,
+              "ev": 1.481,
+              "oddsAtPredict": 6.2,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            },
+            {
+              "date": "2026.12.26",
+              "place": "中山",
+              "race": "5",
+              "raceName": "新馬",
+              "cls": "新馬",
+              "dist": "芝1600",
+              "postTime": "12:20",
+              "number": 8,
+              "name": "レイカーネ",
+              "winProb": 0.3518,
+              "ev": 1.257,
+              "oddsAtPredict": 4.4,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            },
+            {
+              "date": "2026.12.26",
+              "place": "中山",
+              "race": "9",
+              "raceName": "ベストウ･2勝",
+              "cls": "2勝",
+              "dist": "芝1200",
+              "postTime": "14:20",
+              "number": 2,
+              "name": "フェルミアーク",
+              "winProb": 0.2894,
+              "ev": 1.732,
+              "oddsAtPredict": 7.3,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            }
+          ],
+          "revealedAt": "2026-12-26 17:44:18 JST"
         },
         {
           "v": 5,
@@ -12087,8 +12287,58 @@
           "hash": "d946d065f9e9505353441ad0edd09b0e97130190d6a5c9abf0c5189a07130a81",
           "evMin": 1.2,
           "pickCount": 3,
-          "revealed": false,
-          "picks": null
+          "revealed": true,
+          "picks": [
+            {
+              "date": "2026.12.26",
+              "place": "阪神",
+              "race": "12",
+              "raceName": "１勝ｸﾗｽ",
+              "cls": "1勝",
+              "dist": "芝1800",
+              "postTime": "16:05",
+              "number": 14,
+              "name": "アドマイヤシュラ",
+              "winProb": 0.2913,
+              "ev": 1.457,
+              "oddsAtPredict": 6.1,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            },
+            {
+              "date": "2026.12.26",
+              "place": "中山",
+              "race": "5",
+              "raceName": "新馬",
+              "cls": "新馬",
+              "dist": "芝1600",
+              "postTime": "12:20",
+              "number": 8,
+              "name": "レイカーネ",
+              "winProb": 0.3518,
+              "ev": 1.285,
+              "oddsAtPredict": 4.5,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            },
+            {
+              "date": "2026.12.26",
+              "place": "中山",
+              "race": "9",
+              "raceName": "ベストウ･2勝",
+              "cls": "2勝",
+              "dist": "芝1200",
+              "postTime": "14:20",
+              "number": 2,
+              "name": "フェルミアーク",
+              "winProb": 0.2894,
+              "ev": 1.661,
+              "oddsAtPredict": 7,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            }
+          ],
+          "revealedAt": "2026-12-26 17:44:18 JST"
         },
         {
           "v": 6,
@@ -12097,8 +12347,58 @@
           "hash": "e11abfae21b7734182d5a5f51585539732140b829ccd54b3f810fc02f3716e47",
           "evMin": 1.2,
           "pickCount": 3,
-          "revealed": false,
-          "picks": null
+          "revealed": true,
+          "picks": [
+            {
+              "date": "2026.12.26",
+              "place": "阪神",
+              "race": "12",
+              "raceName": "１勝ｸﾗｽ",
+              "cls": "1勝",
+              "dist": "芝1800",
+              "postTime": "16:05",
+              "number": 14,
+              "name": "アドマイヤシュラ",
+              "winProb": 0.2913,
+              "ev": 1.433,
+              "oddsAtPredict": 6,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            },
+            {
+              "date": "2026.12.26",
+              "place": "中山",
+              "race": "5",
+              "raceName": "新馬",
+              "cls": "新馬",
+              "dist": "芝1600",
+              "postTime": "12:20",
+              "number": 8,
+              "name": "レイカーネ",
+              "winProb": 0.32030000000000003,
+              "ev": 1.222,
+              "oddsAtPredict": 4.7,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            },
+            {
+              "date": "2026.12.26",
+              "place": "中山",
+              "race": "9",
+              "raceName": "ベストウ･2勝",
+              "cls": "2勝",
+              "dist": "芝1200",
+              "postTime": "14:20",
+              "number": 2,
+              "name": "フェルミアーク",
+              "winProb": 0.2894,
+              "ev": 1.637,
+              "oddsAtPredict": 6.9,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            }
+          ],
+          "revealedAt": "2026-12-26 17:44:18 JST"
         },
         {
           "v": 7,
@@ -12107,8 +12407,58 @@
           "hash": "dc32819d04f2ebb9096c193d284964f311d878a17db1eb3382d819e0153a7baa",
           "evMin": 1.2,
           "pickCount": 3,
-          "revealed": false,
-          "picks": null
+          "revealed": true,
+          "picks": [
+            {
+              "date": "2026.12.26",
+              "place": "阪神",
+              "race": "12",
+              "raceName": "１勝ｸﾗｽ",
+              "cls": "1勝",
+              "dist": "芝1800",
+              "postTime": "16:05",
+              "number": 14,
+              "name": "アドマイヤシュラ",
+              "winProb": 0.2913,
+              "ev": 1.314,
+              "oddsAtPredict": 5.5,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            },
+            {
+              "date": "2026.12.26",
+              "place": "中山",
+              "race": "5",
+              "raceName": "新馬",
+              "cls": "新馬",
+              "dist": "芝1600",
+              "postTime": "12:20",
+              "number": 8,
+              "name": "レイカーネ",
+              "winProb": 0.32030000000000003,
+              "ev": 1.366,
+              "oddsAtPredict": 5.2,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            },
+            {
+              "date": "2026.12.26",
+              "place": "中山",
+              "race": "9",
+              "raceName": "ベストウ･2勝",
+              "cls": "2勝",
+              "dist": "芝1200",
+              "postTime": "14:20",
+              "number": 2,
+              "name": "フェルミアーク",
+              "winProb": 0.2894,
+              "ev": 1.543,
+              "oddsAtPredict": 6.5,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            }
+          ],
+          "revealedAt": "2026-12-26 17:44:18 JST"
         },
         {
           "v": 8,
@@ -12117,8 +12467,58 @@
           "hash": "2ccc54b995adc9d352c227de437e28834a3c73df6706326285b72f374a372823",
           "evMin": 1.2,
           "pickCount": 3,
-          "revealed": false,
-          "picks": null
+          "revealed": true,
+          "picks": [
+            {
+              "date": "2026.12.26",
+              "place": "阪神",
+              "race": "12",
+              "raceName": "１勝ｸﾗｽ",
+              "cls": "1勝",
+              "dist": "芝1800",
+              "postTime": "16:05",
+              "number": 14,
+              "name": "アドマイヤシュラ",
+              "winProb": 0.2913,
+              "ev": 1.218,
+              "oddsAtPredict": 5.1,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            },
+            {
+              "date": "2026.12.26",
+              "place": "中山",
+              "race": "5",
+              "raceName": "新馬",
+              "cls": "新馬",
+              "dist": "芝1600",
+              "postTime": "12:20",
+              "number": 8,
+              "name": "レイカーネ",
+              "winProb": 0.32030000000000003,
+              "ev": 1.891,
+              "oddsAtPredict": 7.2,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            },
+            {
+              "date": "2026.12.26",
+              "place": "中山",
+              "race": "9",
+              "raceName": "ベストウ･2勝",
+              "cls": "2勝",
+              "dist": "芝1200",
+              "postTime": "14:20",
+              "number": 2,
+              "name": "フェルミアーク",
+              "winProb": 0.2894,
+              "ev": 1.543,
+              "oddsAtPredict": 6.5,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            }
+          ],
+          "revealedAt": "2026-12-26 17:44:18 JST"
         },
         {
           "v": 9,
@@ -12127,8 +12527,58 @@
           "hash": "50916fd33e6f9c7059e87bb3070b4843dda94ea032849498279ad4a571e8ae67",
           "evMin": 1.2,
           "pickCount": 3,
-          "revealed": false,
-          "picks": null
+          "revealed": true,
+          "picks": [
+            {
+              "date": "2026.12.26",
+              "place": "阪神",
+              "race": "12",
+              "raceName": "１勝ｸﾗｽ",
+              "cls": "1勝",
+              "dist": "芝1800",
+              "postTime": "16:05",
+              "number": 14,
+              "name": "アドマイヤシュラ",
+              "winProb": 0.2913,
+              "ev": 1.218,
+              "oddsAtPredict": 5.1,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            },
+            {
+              "date": "2026.12.26",
+              "place": "中山",
+              "race": "5",
+              "raceName": "新馬",
+              "cls": "新馬",
+              "dist": "芝1600",
+              "postTime": "12:20",
+              "number": 8,
+              "name": "レイカーネ",
+              "winProb": 0.32030000000000003,
+              "ev": 1.891,
+              "oddsAtPredict": 7.2,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            },
+            {
+              "date": "2026.12.26",
+              "place": "中山",
+              "race": "9",
+              "raceName": "ベストウ･2勝",
+              "cls": "2勝",
+              "dist": "芝1200",
+              "postTime": "14:20",
+              "number": 2,
+              "name": "フェルミアーク",
+              "winProb": 0.2894,
+              "ev": 1.448,
+              "oddsAtPredict": 6.1,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            }
+          ],
+          "revealedAt": "2026-12-26 17:44:18 JST"
         },
         {
           "v": 10,
@@ -12137,8 +12587,42 @@
           "hash": "fadb7bd1f16c59e90a4b373ba41dc8226e55c844b2b8760cac60a004fa029454",
           "evMin": 1.2,
           "pickCount": 2,
-          "revealed": false,
-          "picks": null
+          "revealed": true,
+          "picks": [
+            {
+              "date": "2026.12.26",
+              "place": "中山",
+              "race": "5",
+              "raceName": "新馬",
+              "cls": "新馬",
+              "dist": "芝1600",
+              "postTime": "12:20",
+              "number": 8,
+              "name": "レイカーネ",
+              "winProb": 0.32030000000000003,
+              "ev": 1.891,
+              "oddsAtPredict": 7.2,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            },
+            {
+              "date": "2026.12.26",
+              "place": "中山",
+              "race": "9",
+              "raceName": "ベストウ･2勝",
+              "cls": "2勝",
+              "dist": "芝1200",
+              "postTime": "14:20",
+              "number": 2,
+              "name": "フェルミアーク",
+              "winProb": 0.29469999999999996,
+              "ev": 1.498,
+              "oddsAtPredict": 6.2,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            }
+          ],
+          "revealedAt": "2026-12-26 17:44:18 JST"
         },
         {
           "v": 11,
@@ -12147,8 +12631,74 @@
           "hash": "09def9edf4ec7060ec2b97c4bc8a6e3c72d0eed4fcc69a8a60db9e0efb55cf28",
           "evMin": 1.2,
           "pickCount": 4,
-          "revealed": false,
-          "picks": null
+          "revealed": true,
+          "picks": [
+            {
+              "date": "2026.12.26",
+              "place": "阪神",
+              "race": "12",
+              "raceName": "１勝ｸﾗｽ",
+              "cls": "1勝",
+              "dist": "芝1800",
+              "postTime": "16:05",
+              "number": 14,
+              "name": "アドマイヤシュラ",
+              "winProb": 0.2913,
+              "ev": 1.218,
+              "oddsAtPredict": 5.1,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            },
+            {
+              "date": "2026.12.26",
+              "place": "中山",
+              "race": "5",
+              "raceName": "新馬",
+              "cls": "新馬",
+              "dist": "芝1600",
+              "postTime": "12:20",
+              "number": 8,
+              "name": "レイカーネ",
+              "winProb": 0.32030000000000003,
+              "ev": 1.891,
+              "oddsAtPredict": 7.2,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            },
+            {
+              "date": "2026.12.26",
+              "place": "中山",
+              "race": "9",
+              "raceName": "ベストウ･2勝",
+              "cls": "2勝",
+              "dist": "芝1200",
+              "postTime": "14:20",
+              "number": 2,
+              "name": "フェルミアーク",
+              "winProb": 0.29469999999999996,
+              "ev": 1.402,
+              "oddsAtPredict": 5.8,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            },
+            {
+              "date": "2026.12.26",
+              "place": "中山",
+              "race": "12",
+              "raceName": "グレイト･3勝",
+              "cls": "3勝",
+              "dist": "芝2500",
+              "postTime": "16:25",
+              "number": 14,
+              "name": "バドリナート",
+              "winProb": 0.1827,
+              "ev": 1.213,
+              "oddsAtPredict": 8.1,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            }
+          ],
+          "revealedAt": "2026-12-26 17:44:18 JST"
         },
         {
           "v": 12,
@@ -12157,64 +12707,185 @@
           "hash": "6df522cfefbd1f2eb8b0c2d4a20726df0c997eca6a3cddcd6eb6822cdcb4f928",
           "evMin": 1.2,
           "pickCount": 2,
-          "revealed": false,
-          "picks": null
+          "revealed": true,
+          "picks": [
+            {
+              "date": "2026.12.26",
+              "place": "中山",
+              "race": "5",
+              "raceName": "新馬",
+              "cls": "新馬",
+              "dist": "芝1600",
+              "postTime": "12:20",
+              "number": 8,
+              "name": "レイカーネ",
+              "winProb": 0.32030000000000003,
+              "ev": 1.891,
+              "oddsAtPredict": 7.2,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            },
+            {
+              "date": "2026.12.26",
+              "place": "中山",
+              "race": "9",
+              "raceName": "ベストウ･2勝",
+              "cls": "2勝",
+              "dist": "芝1200",
+              "postTime": "14:20",
+              "number": 2,
+              "name": "フェルミアーク",
+              "winProb": 0.29469999999999996,
+              "ev": 1.329,
+              "oddsAtPredict": 5.5,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            }
+          ],
+          "revealedAt": "2026-12-26 17:44:18 JST"
         }
       ],
-      "result": null
+      "result": {
+        "all": {
+          "bets": 2,
+          "hits": 0,
+          "hitRate": 0,
+          "top3": 1,
+          "top3Rate": 0.5,
+          "stake": 200,
+          "ret": 0,
+          "roi": 0
+        },
+        "adv": {
+          "bets": 1,
+          "hits": 0,
+          "hitRate": 0,
+          "top3": 0,
+          "top3Rate": 0,
+          "stake": 100,
+          "ret": 0,
+          "roi": 0
+        },
+        "myAll": {
+          "bets": 2,
+          "hits": 0,
+          "hitRate": 0,
+          "top3": 1,
+          "top3Rate": 0.5,
+          "stake": 200,
+          "ret": 0,
+          "roi": 0
+        },
+        "myAdv": {
+          "bets": 1,
+          "hits": 0,
+          "hitRate": 0,
+          "top3": 0,
+          "top3Rate": 0,
+          "stake": 100,
+          "ret": 0,
+          "roi": 0
+        },
+        "skipped": 0,
+        "added": 0,
+        "unknown": 0
+      },
+      "official": {
+        "picks": [
+          {
+            "date": "2026.12.26",
+            "place": "中山",
+            "race": "5",
+            "raceName": "新馬",
+            "cls": "新馬",
+            "dist": "芝1600",
+            "postTime": "12:20",
+            "number": 8,
+            "name": "レイカーネ",
+            "winProb": 0.32030000000000003,
+            "ev": 1.366,
+            "oddsAtPredict": 5.2,
+            "aiRank": 1,
+            "mark": "★推奨 [AI1位 EV1.2超]",
+            "fromVersion": 7,
+            "finish": 3,
+            "payout": 0
+          },
+          {
+            "date": "2026.12.26",
+            "place": "中山",
+            "race": "9",
+            "raceName": "ベストウ･2勝",
+            "cls": "2勝",
+            "dist": "芝1200",
+            "postTime": "14:20",
+            "number": 2,
+            "name": "フェルミアーク",
+            "winProb": 0.29469999999999996,
+            "ev": 1.402,
+            "oddsAtPredict": 5.8,
+            "aiRank": 1,
+            "mark": "★推奨 [AI1位 EV1.2超]",
+            "fromVersion": 11,
+            "finish": 11,
+            "payout": 0
+          }
+        ],
+        "unknownPostTime": 0
+      }
     }
   ],
   "summary": {
     "all": {
-      "days": 27,
-      "bets": 75,
+      "days": 28,
+      "bets": 77,
       "hits": 13,
-      "top3": 33,
-      "stake": 7500,
+      "top3": 34,
+      "stake": 7700,
       "ret": 6590,
-      "hitRate": 0.17333333333333334,
-      "top3Rate": 0.44,
-      "roi": 0.8786666666666667
+      "hitRate": 0.16883116883116883,
+      "top3Rate": 0.44155844155844154,
+      "roi": 0.8558441558441559
     },
     "adv": {
-      "days": 23,
-      "bets": 41,
+      "days": 24,
+      "bets": 42,
       "hits": 8,
       "top3": 20,
-      "stake": 4100,
+      "stake": 4200,
       "ret": 3910,
-      "hitRate": 0.1951219512195122,
-      "top3Rate": 0.4878048780487805,
-      "roi": 0.9536585365853658
+      "hitRate": 0.19047619047619047,
+      "top3Rate": 0.47619047619047616,
+      "roi": 0.930952380952381
     },
     "myAll": {
-      "days": 27,
-      "bets": 72,
+      "days": 28,
+      "bets": 74,
       "hits": 13,
-      "top3": 33,
-      "stake": 7200,
+      "top3": 34,
+      "stake": 7400,
       "ret": 6590,
-      "hitRate": 0.18055555555555555,
-      "top3Rate": 0.4583333333333333,
-      "roi": 0.9152777777777777
+      "hitRate": 0.17567567567567569,
+      "top3Rate": 0.4594594594594595,
+      "roi": 0.8905405405405405
     },
     "myAdv": {
-      "days": 23,
-      "bets": 41,
+      "days": 24,
+      "bets": 42,
       "hits": 8,
       "top3": 20,
-      "stake": 4100,
+      "stake": 4200,
       "ret": 3910,
-      "hitRate": 0.1951219512195122,
-      "top3Rate": 0.4878048780487805,
-      "roi": 0.9536585365853658
+      "hitRate": 0.19047619047619047,
+      "top3Rate": 0.47619047619047616,
+      "roi": 0.930952380952381
     },
     "skipped": 4,
     "added": 1,
     "evMin": 1.2,
     "aiRank": 1,
     "stakePerBet": 100,
-    "updatedAt": "2026-12-20 17:44:29 JST"
+    "updatedAt": "2026-12-26 17:44:19 JST"
   },
   "worldlog": [
     {
@@ -12797,6 +13468,76 @@
       "postRace": false,
       "datHash": "17ffeef637934ddbd2de8fab65ea268ac5f2ccc7d4ab15f97a5b2f3c9613167a",
       "datFile": "data/worlds/2026-12-20_17ffeef6.dat"
+    },
+    {
+      "date": "2026-12-26",
+      "place": "阪神",
+      "race": 11,
+      "raceName": "阪神カッ",
+      "grade": "G2",
+      "dist": 1400,
+      "top3": [
+        {
+          "number": 5,
+          "name": "ダイヤモンドノット",
+          "waku": 4
+        },
+        {
+          "number": 6,
+          "name": "エコロヴァルツ",
+          "waku": 4
+        },
+        {
+          "number": 1,
+          "name": "カヴァレリッツォ",
+          "waku": 1
+        }
+      ],
+      "worlds": [
+        143,
+        651
+      ],
+      "worldCount": 1000,
+      "payout3t": 19060,
+      "createdAt": "2026-12-25T10:44:03.713Z",
+      "postRace": false,
+      "datHash": "31d908cf8f4a2ee5ec79c7d10da1a2b249f39e80766b425e884480a2d3adac9d",
+      "datFile": "data/worlds/2026-12-26_31d908cf.dat"
+    },
+    {
+      "date": "2026-12-26",
+      "place": "中山",
+      "race": 11,
+      "raceName": "ホープフ",
+      "grade": "G1",
+      "dist": 2000,
+      "top3": [
+        {
+          "number": 11,
+          "name": "スタースポット",
+          "waku": 6
+        },
+        {
+          "number": 13,
+          "name": "アゴルディーノ",
+          "waku": 7
+        },
+        {
+          "number": 2,
+          "name": "オンユアマークス",
+          "waku": 1
+        }
+      ],
+      "worlds": [
+        299,
+        336
+      ],
+      "worldCount": 1000,
+      "payout3t": 115730,
+      "createdAt": "2026-12-25T10:44:03.713Z",
+      "postRace": false,
+      "datHash": "31d908cf8f4a2ee5ec79c7d10da1a2b249f39e80766b425e884480a2d3adac9d",
+      "datFile": "data/worlds/2026-12-26_31d908cf.dat"
     }
   ],
   "excluded": [
