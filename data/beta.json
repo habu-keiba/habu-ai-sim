@@ -897,7 +897,7 @@
   },
   {
    "date": "2026-12-26",
-   "settled": false,
+   "settled": true,
    "revealed": false,
    "entries": [
     {
@@ -917,19 +917,19 @@
     }
    ],
    "result": {
-    "bets": 0,
+    "bets": 3,
     "ret": 0,
     "void": 0,
-    "wait": 3
+    "wait": 0
    }
   }
  ],
  "summary": {
-  "days": 14,
-  "bets": 142,
-  "stake": 14200,
+  "days": 15,
+  "bets": 145,
+  "stake": 14500,
   "ret": 12800.0,
-  "roi": 0.9014084507042254
+  "roi": 0.8827586206896552
  },
- "updatedAt": "2026-12-26 16:00:27 JST"
+ "updatedAt": "2026-12-26 17:44:24 JST"
 }
