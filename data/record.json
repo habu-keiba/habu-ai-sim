@@ -12844,8 +12844,26 @@
           "hash": "4e779f97e693b7ee4f3ea4d1261273d6484fc5c5695f91a33335d200fb52e899",
           "evMin": 1.2,
           "pickCount": 1,
-          "revealed": false,
-          "picks": null
+          "revealed": true,
+          "picks": [
+            {
+              "date": "2026.12.27",
+              "place": "中山",
+              "race": "12",
+              "raceName": "ファイＨ･3勝",
+              "cls": "3勝",
+              "dist": "芝1600",
+              "postTime": "16:25",
+              "number": 3,
+              "name": "マクリール",
+              "winProb": 0.1821,
+              "ev": 1.554,
+              "oddsAtPredict": 11.5,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            }
+          ],
+          "revealedAt": "2026-12-27 17:43:46 JST"
         },
         {
           "v": 2,
@@ -12854,8 +12872,26 @@
           "hash": "a17853be495a9ec3d72e1f8c0cb3973561a36b69d919538eb790111a94edaee4",
           "evMin": 1.2,
           "pickCount": 1,
-          "revealed": false,
-          "picks": null
+          "revealed": true,
+          "picks": [
+            {
+              "date": "2026.12.27",
+              "place": "中山",
+              "race": "12",
+              "raceName": "ファイＨ･3勝",
+              "cls": "3勝",
+              "dist": "芝1600",
+              "postTime": "16:25",
+              "number": 3,
+              "name": "マクリール",
+              "winProb": 0.1821,
+              "ev": 1.459,
+              "oddsAtPredict": 10.8,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            }
+          ],
+          "revealedAt": "2026-12-27 17:43:46 JST"
         },
         {
           "v": 3,
@@ -12864,8 +12900,26 @@
           "hash": "c5a6371387aadf5e786908132181b2e0ff661b866f2c85b9b814ef35574e3b5c",
           "evMin": 1.2,
           "pickCount": 1,
-          "revealed": false,
-          "picks": null
+          "revealed": true,
+          "picks": [
+            {
+              "date": "2026.12.27",
+              "place": "中山",
+              "race": "12",
+              "raceName": "ファイＨ･3勝",
+              "cls": "3勝",
+              "dist": "芝1600",
+              "postTime": "16:25",
+              "number": 3,
+              "name": "マクリール",
+              "winProb": 0.1821,
+              "ev": 1.486,
+              "oddsAtPredict": 11,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            }
+          ],
+          "revealedAt": "2026-12-27 17:43:46 JST"
         },
         {
           "v": 4,
@@ -12874,8 +12928,26 @@
           "hash": "d034d42d14fc58bfb0f4042c995cd0db96a1e8570f171c0081d782d5042630cf",
           "evMin": 1.2,
           "pickCount": 1,
-          "revealed": false,
-          "picks": null
+          "revealed": true,
+          "picks": [
+            {
+              "date": "2026.12.27",
+              "place": "中山",
+              "race": "12",
+              "raceName": "ファイＨ･3勝",
+              "cls": "3勝",
+              "dist": "芝1600",
+              "postTime": "16:25",
+              "number": 3,
+              "name": "マクリール",
+              "winProb": 0.1821,
+              "ev": 1.54,
+              "oddsAtPredict": 11.4,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            }
+          ],
+          "revealedAt": "2026-12-27 17:43:46 JST"
         },
         {
           "v": 5,
@@ -12884,8 +12956,26 @@
           "hash": "730321391a6685956aca7ec505f9ef747b2ecd09a3a578fdac72502f42c447d7",
           "evMin": 1.2,
           "pickCount": 1,
-          "revealed": false,
-          "picks": null
+          "revealed": true,
+          "picks": [
+            {
+              "date": "2026.12.27",
+              "place": "中山",
+              "race": "12",
+              "raceName": "ファイＨ･3勝",
+              "cls": "3勝",
+              "dist": "芝1600",
+              "postTime": "16:25",
+              "number": 3,
+              "name": "マクリール",
+              "winProb": 0.1821,
+              "ev": 1.513,
+              "oddsAtPredict": 11.2,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            }
+          ],
+          "revealedAt": "2026-12-27 17:43:46 JST"
         },
         {
           "v": 6,
@@ -12894,8 +12984,26 @@
           "hash": "548c3bba34208ad62c3f775e2b323efb65249149108b965016226a55b871d2b1",
           "evMin": 1.2,
           "pickCount": 1,
-          "revealed": false,
-          "picks": null
+          "revealed": true,
+          "picks": [
+            {
+              "date": "2026.12.27",
+              "place": "中山",
+              "race": "12",
+              "raceName": "ファイＨ･3勝",
+              "cls": "3勝",
+              "dist": "芝1600",
+              "postTime": "16:25",
+              "number": 3,
+              "name": "マクリール",
+              "winProb": 0.1821,
+              "ev": 1.432,
+              "oddsAtPredict": 10.6,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            }
+          ],
+          "revealedAt": "2026-12-27 17:43:46 JST"
         },
         {
           "v": 7,
@@ -12904,8 +13012,26 @@
           "hash": "50b9332c070dfe81cb9f34cf2984eefedf88b3d2a11714437307b5971e0a1dec",
           "evMin": 1.2,
           "pickCount": 1,
-          "revealed": false,
-          "picks": null
+          "revealed": true,
+          "picks": [
+            {
+              "date": "2026.12.27",
+              "place": "中山",
+              "race": "12",
+              "raceName": "ファイＨ･3勝",
+              "cls": "3勝",
+              "dist": "芝1600",
+              "postTime": "16:25",
+              "number": 3,
+              "name": "マクリール",
+              "winProb": 0.1821,
+              "ev": 1.418,
+              "oddsAtPredict": 10.5,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            }
+          ],
+          "revealedAt": "2026-12-27 17:43:46 JST"
         },
         {
           "v": 8,
@@ -12914,8 +13040,26 @@
           "hash": "117b653aac27cd3737122b62fc60611f722d74b3b5a0618da506f4d646e5c40b",
           "evMin": 1.2,
           "pickCount": 1,
-          "revealed": false,
-          "picks": null
+          "revealed": true,
+          "picks": [
+            {
+              "date": "2026.12.27",
+              "place": "中山",
+              "race": "12",
+              "raceName": "ファイＨ･3勝",
+              "cls": "3勝",
+              "dist": "芝1600",
+              "postTime": "16:25",
+              "number": 3,
+              "name": "マクリール",
+              "winProb": 0.1821,
+              "ev": 1.478,
+              "oddsAtPredict": 9.9,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            }
+          ],
+          "revealedAt": "2026-12-27 17:43:46 JST"
         },
         {
           "v": 9,
@@ -12924,8 +13068,26 @@
           "hash": "9f7630bac0d81059d1baa7f53d3c72948e1badc13829a88ee851d8d767cd56d0",
           "evMin": 1.2,
           "pickCount": 1,
-          "revealed": false,
-          "picks": null
+          "revealed": true,
+          "picks": [
+            {
+              "date": "2026.12.27",
+              "place": "中山",
+              "race": "12",
+              "raceName": "ファイＨ･3勝",
+              "cls": "3勝",
+              "dist": "芝1600",
+              "postTime": "16:25",
+              "number": 3,
+              "name": "マクリール",
+              "winProb": 0.1821,
+              "ev": 1.351,
+              "oddsAtPredict": 10,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            }
+          ],
+          "revealedAt": "2026-12-27 17:43:46 JST"
         },
         {
           "v": 10,
@@ -12934,8 +13096,26 @@
           "hash": "b9bb966bc8e8eb9221d0b1048aa3086df42262b27b9df03879b28264b18784b3",
           "evMin": 1.2,
           "pickCount": 1,
-          "revealed": false,
-          "picks": null
+          "revealed": true,
+          "picks": [
+            {
+              "date": "2026.12.27",
+              "place": "中山",
+              "race": "12",
+              "raceName": "ファイＨ･3勝",
+              "cls": "3勝",
+              "dist": "芝1600",
+              "postTime": "16:25",
+              "number": 3,
+              "name": "マクリール",
+              "winProb": 0.1821,
+              "ev": 1.405,
+              "oddsAtPredict": 10.4,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            }
+          ],
+          "revealedAt": "2026-12-27 17:43:46 JST"
         },
         {
           "v": 11,
@@ -12944,8 +13124,26 @@
           "hash": "f9ae4f808efea0e9f91b13cec09a3220fd9459649bc37114c41d75e2a3314cf3",
           "evMin": 1.2,
           "pickCount": 1,
-          "revealed": false,
-          "picks": null
+          "revealed": true,
+          "picks": [
+            {
+              "date": "2026.12.27",
+              "place": "中山",
+              "race": "12",
+              "raceName": "ファイＨ･3勝",
+              "cls": "3勝",
+              "dist": "芝1600",
+              "postTime": "16:25",
+              "number": 3,
+              "name": "マクリール",
+              "winProb": 0.1925,
+              "ev": 1.485,
+              "oddsAtPredict": 10.4,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            }
+          ],
+          "revealedAt": "2026-12-27 17:43:46 JST"
         },
         {
           "v": 12,
@@ -12954,8 +13152,26 @@
           "hash": "1224dfa0944f92cc1b3ca0de07764dba337209025ea6b87e3d233de0c3ce6d96",
           "evMin": 1.2,
           "pickCount": 1,
-          "revealed": false,
-          "picks": null
+          "revealed": true,
+          "picks": [
+            {
+              "date": "2026.12.27",
+              "place": "中山",
+              "race": "12",
+              "raceName": "ファイＨ･3勝",
+              "cls": "3勝",
+              "dist": "芝1600",
+              "postTime": "16:25",
+              "number": 3,
+              "name": "マクリール",
+              "winProb": 0.1925,
+              "ev": 1.699,
+              "oddsAtPredict": 11.9,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            }
+          ],
+          "revealedAt": "2026-12-27 17:43:46 JST"
         },
         {
           "v": 13,
@@ -12964,64 +13180,150 @@
           "hash": "69ab4a167a4edbe871fa5aecde3bfe8aab348e84dc6488cbcab11a2b92d47668",
           "evMin": 1.2,
           "pickCount": 1,
-          "revealed": false,
-          "picks": null
+          "revealed": true,
+          "picks": [
+            {
+              "date": "2026.12.27",
+              "place": "中山",
+              "race": "12",
+              "raceName": "ファイＨ･3勝",
+              "cls": "3勝",
+              "dist": "芝1600",
+              "postTime": "16:25",
+              "number": 3,
+              "name": "マクリール",
+              "winProb": 0.1925,
+              "ev": 1.436,
+              "oddsAtPredict": 9.1,
+              "aiRank": 1,
+              "mark": "★推奨 [AI1位 EV1.2超]"
+            }
+          ],
+          "revealedAt": "2026-12-27 17:43:46 JST"
         }
       ],
-      "result": null
+      "result": {
+        "all": {
+          "bets": 1,
+          "hits": 0,
+          "hitRate": 0,
+          "top3": 0,
+          "top3Rate": 0,
+          "stake": 100,
+          "ret": 0,
+          "roi": 0
+        },
+        "adv": {
+          "bets": 1,
+          "hits": 0,
+          "hitRate": 0,
+          "top3": 0,
+          "top3Rate": 0,
+          "stake": 100,
+          "ret": 0,
+          "roi": 0
+        },
+        "myAll": {
+          "bets": 1,
+          "hits": 0,
+          "hitRate": 0,
+          "top3": 0,
+          "top3Rate": 0,
+          "stake": 100,
+          "ret": 0,
+          "roi": 0
+        },
+        "myAdv": {
+          "bets": 1,
+          "hits": 0,
+          "hitRate": 0,
+          "top3": 0,
+          "top3Rate": 0,
+          "stake": 100,
+          "ret": 0,
+          "roi": 0
+        },
+        "skipped": 0,
+        "added": 0,
+        "unknown": 0
+      },
+      "official": {
+        "picks": [
+          {
+            "date": "2026.12.27",
+            "place": "中山",
+            "race": "12",
+            "raceName": "ファイＨ･3勝",
+            "cls": "3勝",
+            "dist": "芝1600",
+            "postTime": "16:25",
+            "number": 3,
+            "name": "マクリール",
+            "winProb": 0.1925,
+            "ev": 1.699,
+            "oddsAtPredict": 11.9,
+            "aiRank": 1,
+            "mark": "★推奨 [AI1位 EV1.2超]",
+            "fromVersion": 12,
+            "finish": 13,
+            "payout": 0
+          }
+        ],
+        "unknownPostTime": 0
+      }
     }
   ],
   "summary": {
     "all": {
-      "days": 28,
-      "bets": 77,
+      "days": 29,
+      "bets": 78,
       "hits": 13,
       "top3": 34,
-      "stake": 7700,
+      "stake": 7800,
       "ret": 6590,
-      "hitRate": 0.16883116883116883,
-      "top3Rate": 0.44155844155844154,
-      "roi": 0.8558441558441559
+      "hitRate": 0.16666666666666666,
+      "top3Rate": 0.4358974358974359,
+      "roi": 0.8448717948717949
     },
     "adv": {
-      "days": 24,
-      "bets": 42,
+      "days": 25,
+      "bets": 43,
       "hits": 8,
       "top3": 20,
-      "stake": 4200,
+      "stake": 4300,
       "ret": 3910,
-      "hitRate": 0.19047619047619047,
-      "top3Rate": 0.47619047619047616,
-      "roi": 0.930952380952381
+      "hitRate": 0.18604651162790697,
+      "top3Rate": 0.46511627906976744,
+      "roi": 0.9093023255813953
     },
     "myAll": {
-      "days": 28,
-      "bets": 74,
+      "days": 29,
+      "bets": 75,
       "hits": 13,
       "top3": 34,
-      "stake": 7400,
+      "stake": 7500,
       "ret": 6590,
-      "hitRate": 0.17567567567567569,
-      "top3Rate": 0.4594594594594595,
-      "roi": 0.8905405405405405
+      "hitRate": 0.17333333333333334,
+      "top3Rate": 0.4533333333333333,
+      "roi": 0.8786666666666667
     },
     "myAdv": {
-      "days": 24,
-      "bets": 42,
+      "days": 25,
+      "bets": 43,
       "hits": 8,
       "top3": 20,
-      "stake": 4200,
+      "stake": 4300,
       "ret": 3910,
-      "hitRate": 0.19047619047619047,
-      "top3Rate": 0.47619047619047616,
-      "roi": 0.930952380952381
+      "hitRate": 0.18604651162790697,
+      "top3Rate": 0.46511627906976744,
+      "roi": 0.9093023255813953
     },
     "skipped": 4,
     "added": 1,
     "evMin": 1.2,
     "aiRank": 1,
     "stakePerBet": 100,
-    "updatedAt": "2026-12-26 17:44:19 JST"
+    "updatedAt": "2026-12-27 17:43:46 JST"
   },
   "worldlog": [
     {
@@ -13674,6 +13976,40 @@
       "postRace": false,
       "datHash": "31d908cf8f4a2ee5ec79c7d10da1a2b249f39e80766b425e884480a2d3adac9d",
       "datFile": "data/worlds/2026-12-26_31d908cf.dat"
+    },
+    {
+      "date": "2026-12-27",
+      "place": "中山",
+      "race": 11,
+      "raceName": "有馬記念",
+      "grade": "G1",
+      "dist": 2500,
+      "top3": [
+        {
+          "number": 1,
+          "name": "クロワデュノール",
+          "waku": 1
+        },
+        {
+          "number": 15,
+          "name": "バステール",
+          "waku": 8
+        },
+        {
+          "number": 2,
+          "name": "ダノンデサイル",
+          "waku": 1
+        }
+      ],
+      "worlds": [
+        889
+      ],
+      "worldCount": 1000,
+      "payout3t": 5150,
+      "createdAt": "2026-12-25T10:44:03.713Z",
+      "postRace": false,
+      "datHash": "31d908cf8f4a2ee5ec79c7d10da1a2b249f39e80766b425e884480a2d3adac9d",
+      "datFile": "data/worlds/2026-12-27_31d908cf.dat"
     }
   ],
   "excluded": [
